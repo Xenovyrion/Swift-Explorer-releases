@@ -18,9 +18,10 @@
 ## Pourquoi Swift Explorer ?
 
 - **Instantané** : un dossier de 100 000 fichiers affiche ses premières lignes en moins de 10 ms. Le listage, le tri, les miniatures, la recherche et les copies tournent en arrière-plan : la fenêtre ne gèle jamais.
-- **Moderne** : fenêtre en verre dépoli, onglets verticaux, fil d'Ariane, panneau d'aperçu avec les métadonnées des photos, des musiques et des documents.
-- **Personnalisable** : cinq thèmes livrés (dont un thème « Contraste élevé »), thèmes en fichiers texte modifiables et appliqués en direct, densité des lignes réglable.
+- **Moderne** : fenêtre en verre dépoli, onglets verticaux, double volet, aperçu de presque tout (photos, PDF, documents Office, code, musique et vidéo) sans ouvrir de programme.
+- **Personnalisable** : thèmes, couleurs, polices, fond de fenêtre, raccourcis, barre d'outils, réglages par dossier ; chaque fonctionnalité peut être désactivée.
 - **Compatible** : copier-coller et glisser-déposer avec l'Explorateur Windows, menu contextuel de Windows (Ouvrir avec, 7-Zip…), corbeille, Ctrl+Z.
+- **Outillé** : archives comme des dossiers, renommage par lot, « Qui utilise ce fichier ? », redimensionnement d'images, texte des images.
 
 ## Installation
 
@@ -53,12 +54,16 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Espace | Aperçu en grand (Quick Look) |
 | Alt+P | Afficher / masquer le panneau d'aperçu |
 | Ctrl+C · Ctrl+X · Ctrl+V | Copier, couper, coller |
+| Ctrl+Maj+V | Coller comme fichier (texte ou image du presse-papiers) |
 | F2 | Renommer (plusieurs éléments : renommage par lot) |
 | Ctrl+Maj+C · Alt+Entrée | Copier le chemin · Propriétés |
 | Suppr · Maj+Suppr | Corbeille · supprimer définitivement |
 | Ctrl+Z | Annuler la dernière opération |
 | Ctrl+H | Afficher les fichiers cachés |
+| Ctrl+Maj+P | Palette de commandes |
 | Ctrl+, | Réglages |
+
+Tous les raccourcis se modifient dans Réglages → Raccourcis clavier.
 
 La recherche ignore la casse et les accents (« ete » trouve « Été ») et tolère les lettres manquantes (« rppor » trouve « rapport ») ; `ext:pdf,docx` limite aux extensions données.
 
@@ -66,18 +71,71 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 
 ## Fonctionnalités
 
-- **Navigation** : onglets, historique, fil d'Ariane cliquable, saisie de chemin avec complétion (`%VAR%`, `~` et `shell:` acceptés), favoris, lecteurs avec jauge d'espace, éléments récents.
-- **Recherche sur tous les disques** (Ctrl+K) : un service Windows indexe les noms des fichiers des disques NTFS et répond pendant la frappe. Option de l'installateur, ou Réglages → Général (Windows demande les droits administrateur) ; chacun ne voit que les dossiers qu'il a le droit d'ouvrir.
-- **Trois vues** : détails (colonnes triables, largeur réglable, colonne « Créé », regroupement par type, date ou taille), grille de miniatures, colonnes à la macOS.
+### Navigation
+- **Onglets verticaux** à gauche, avec un titre personnalisé (double-clic) ; clic du milieu sur un dossier pour l'ouvrir dans un nouvel onglet.
+- **Double volet** (Ctrl+\) : deux dossiers côte à côte, chacun avec son adresse, sa recherche et son historique ; glissez de l'un à l'autre pour copier ou déplacer.
+- **Fil d'Ariane** cliquable et **saisie de chemin** avec complétion (Tab), `%VAR%`, `~` et `shell:` acceptés.
+- **Historique** précédent / suivant, boutons latéraux de la souris compris ; Alt+↑ remonte au parent et resélectionne le dossier quitté.
+- **Barre latérale** : favoris (glissez-y un dossier pour l'épingler), éléments récents, lecteurs avec jauge d'espace libre, réseau.
+
+### Affichage
+- **Trois vues** : détails, grille de vignettes (taille réglable à Ctrl+molette) et colonnes à la macOS.
+- **Colonnes** triables et redimensionnables (Modifié, Créé, Type, Taille) ; **regroupement** par type, date ou taille.
 - **Taille des dossiers**, calculée en arrière-plan et comptée dans la taille de la sélection.
-- **Aperçu** : images, texte et code, métadonnées (dimensions, appareil photo, durée, artiste, auteur, pages) et mots-clés.
-- **Fichiers** : copier, couper, coller, glisser-déposer (y compris depuis l'Explorateur Windows et le bureau), sélection au lasso, renommer, renommage par lot (modèle numéroté, rechercher / remplacer, casse, aperçu), nouveau dossier, corbeille, annulation.
-- **Double volet** (Ctrl+\) : deux dossiers côte à côte, glisser de l'un à l'autre.
-- **Archives** : .zip, .7z, .rar, .tar, .tar.gz, .cab… s'ouvrent comme des dossiers, avec aperçu ; extraction par glisser-déposer ou Ctrl+C ; archives protégées par mot de passe. Les .zip (et les .7z et .tar si [7-Zip](https://7-zip.org) est installé) se modifient comme des dossiers. « Compresser… » choisit le format, le niveau, le mot de passe (AES-256) et le découpage en volumes.
+- **Miniatures** des images, vidéos et documents, chargées seulement pour ce qui est à l'écran.
+- **Réglages par dossier** : chaque dossier retient sa vue et son tri, et peut avoir sa propre couleur d'accent.
+- Densité des lignes (compacte, standard, confortable), fichiers cachés (Ctrl+H), éléments coupés grisés jusqu'au collage.
+
+### Recherche
+- **Filtre instantané** du dossier (Ctrl+F, ou tapez simplement des lettres) ; Entrée cherche aussi dans les sous-dossiers.
+- **Recherche sur tous les disques** (Ctrl+K) : un service Windows indexe les noms de fichiers des disques NTFS et répond pendant la frappe ; chacun ne voit que ce qu'il a le droit d'ouvrir.
+- Casse et accents ignorés (« ete » trouve « Été »), lettres manquantes tolérées (« rppor » trouve « rapport »), `ext:pdf,docx` pour filtrer par extension.
+
+### Aperçu
+- **Panneau d'aperçu** à droite (Alt+P) et **aperçu en grand** (Espace, ← → pour passer au voisin) :
+  - images (SVG compris), vidéos avec leur miniature ;
+  - **PDF** : première page dans le panneau, toutes les pages dans l'aperçu en grand ;
+  - **Word, Excel, PowerPoint, Outlook…** montrés par le programme qui les gère, comme dans l'Explorateur Windows ;
+  - **Markdown** mis en forme, **code coloré** (Rust, Python, JavaScript, C#, PowerShell, JSON, TOML, YAML…), texte ;
+  - **lecture audio et vidéo** (MP3, FLAC, WAV, AAC, MP4, MOV, MKV…) avec barre de progression ;
+  - **texte d'une image** lu par la reconnaissance de caractères de Windows, prêt à copier ;
+  - contenu d'un fichier situé dans une archive.
+- **Métadonnées** : dimensions, appareil photo et réglages de prise de vue, durée, artiste, album, auteur, nombre de pages ; mots-clés.
+
+### Fichiers
+- Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso**.
+- Copies et déplacements en arrière-plan, avec progression et annulation ; en cas de conflit, les deux versions sont comparées et vous choisissez (garder les deux, remplacer, ignorer).
+- Corbeille, suppression définitive (Maj+Suppr), **Ctrl+Z** pour annuler la dernière opération.
+- Renommer (F2, ou clic lent sur le nom) ; **renommage par lot** : modèle numéroté, date de prise de vue des photos, nom du dossier, rechercher / remplacer (expressions régulières comprises), casse, numérotation par dossier, aperçu des nouveaux noms, annulable.
+- **Nouveau** : dossier, document texte, et vos propres **modèles** (fichiers ou arborescences complètes déposés dans le dossier des modèles).
+- **Coller comme fichier** (Ctrl+Maj+V) : le texte ou l'image du presse-papiers (une capture d'écran par exemple) devient un fichier.
+- Copier le chemin (Ctrl+Maj+C), Propriétés de Windows (Alt+Entrée), ouvrir un Terminal ou l'Explorateur Windows ici.
+
+### Archives
+- **.zip, .7z, .rar, .tar, .tar.gz, .cab** et archives découpées s'ouvrent comme des dossiers, avec aperçu, tri et filtre.
+- Extraction par glisser-déposer, Ctrl+C ou « Extraire dans un dossier » ; archives protégées par mot de passe.
+- Les .zip (et les .7z et .tar avec [7-Zip](https://7-zip.org)) se **modifient comme des dossiers** : ajouter, renommer, supprimer.
+- **Compresser** : format (.zip, .7z, .tar, .tar.gz), niveau, mot de passe (AES-256), noms chiffrés (.7z), découpage en volumes.
+
+### Outils
+- **Qui utilise ce fichier ?** : les programmes qui gardent un fichier ou un dossier ouvert, avec « Fermer le programme » (il peut proposer d'enregistrer) ou « Forcer l'arrêt ».
+- **Redimensionner des images** : petite, moyenne, grande, 4K ou taille libre ; JPEG, PNG ou format d'origine ; copies à côté ou remplacement ; photos redressées.
+- **Copier le texte d'une image** (reconnaissance de caractères de Windows).
+
+### Personnalisation
+- **Thèmes** : Crépuscule (par défaut), Atelier, Studio, Papier et Contraste élevé ; thèmes en fichiers texte, appliqués dans la seconde à chaque enregistrement.
+- **Apparence** par-dessus le thème : couleur d'accent, polices, taille du texte, arrondis, opacité des panneaux ; **fond de fenêtre** en verre dépoli, dégradé ou image de votre choix.
+- **Raccourcis clavier** tous modifiables, y compris à deux touches (Ctrl+K puis Ctrl+T) ; **palette de commandes** (Ctrl+Maj+P).
+- **Barre d'outils** personnalisable : ajouter, ordonner, retirer les boutons.
+- **Menu du clic droit** de Swift Explorer, rapide et clair ; le menu complet de Windows (Ouvrir avec, Envoyer vers, 7-Zip…) reste à un clic, ou Maj+clic droit.
+- **Fonctionnalités activables une à une** : archives, aperçu en grand, double volet, lasso, clic lent, filtrage à la frappe, éléments récents, taille des dossiers.
+- **Modules** : des commandes supplémentaires ajoutées au menu par de simples fichiers texte ; un module n'est actif qu'une fois activé par vous.
+
+### Intégration à Windows
+- **Explorateur par défaut** (option) : dossiers, lecteurs et Win+E s'ouvrent dans Swift Explorer.
+- **Toujours prêt** : reste en mémoire après la dernière fenêtre pour que la suivante s'ouvre instantanément ; icône dans la zone de notification ; lancement avec Windows en option.
 - **Réseau** : connecter un lecteur réseau, parcourir les partages d'un serveur (`\\serveur`).
-- **Thèmes** : Crépuscule (par défaut), Atelier, Studio, Papier et Contraste élevé. Réglages → Apparence → « Ouvrir le dossier des thèmes » pour les modifier : chaque enregistrement est appliqué dans la seconde.
-- **Modules** : des commandes supplémentaires peuvent être ajoutées au menu « … » par de simples fichiers texte (Réglages → Modules). Un module n'est actif qu'une fois activé par vous.
-- **Nouveautés** : Réglages → Nouveautés affiche les notes de chaque version.
+- **Mises à jour automatiques** et signées ; **Nouveautés** dans les réglages.
 
 ## Remplacer l'Explorateur Windows
 
