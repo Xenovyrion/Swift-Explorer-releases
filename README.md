@@ -25,8 +25,11 @@
 ## Installation
 
 1. Téléchargez **`SwiftExplorer-Setup.exe`** depuis la [dernière version](https://github.com/Xenovyrion/Swift-Explorer-releases/releases/latest).
-2. Lancez-le et répondez **Oui** : Swift Explorer s'installe pour votre compte (dans `%LOCALAPPDATA%\Programs\Swift Explorer`), avec un raccourci dans le menu Démarrer, puis s'ouvre. Aucun droit administrateur.
-3. Les mises à jour sont ensuite automatiques.
+2. Lancez-le et suivez l'assistant (droits administrateur demandés). Choisissez si Swift Explorer remplace l'Explorateur Windows, active la recherche sur tous les disques et se lance avec Windows.
+3. Épinglez-le à la barre des tâches : menu Démarrer → clic droit sur Swift Explorer → **Épingler à la barre des tâches** (Windows ne permet à aucun programme de le faire lui-même ; Réglages → Général → **Ouvrir la liste des applications** y mène aussi). Pour retirer l'Explorateur : clic droit sur son icône → Détacher.
+4. Les mises à jour sont ensuite automatiques.
+
+Swift Explorer s'installe dans Program Files, pour tous les comptes de l'ordinateur. Si la version 1.1.0 était installée pour votre compte seulement, l'installateur la remplace.
 
 Version portable, sans installation : téléchargez plutôt `swift-explorer.exe` et lancez-le depuis le dossier de votre choix (modifiable, pour les mises à jour).
 
@@ -43,7 +46,7 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Alt+↑ | Dossier parent |
 | Ctrl+L | Saisir un chemin (Tab complète) |
 | Ctrl+F | Filtrer le dossier (Entrée : chercher aussi dans les sous-dossiers) |
-| Ctrl+K | Rechercher sur tous les disques (à activer dans Réglages → Général) |
+| Ctrl+K | Rechercher sur tous les disques (option de l'installateur ou Réglages → Général) |
 | Ctrl+T · Ctrl+W · Ctrl+Tab | Nouvel onglet · fermer l'onglet · onglet suivant |
 | Ctrl+1 · Ctrl+2 · Ctrl+3 | Vue détails · grille · colonnes |
 | Espace | Aperçu en grand (Quick Look) |
@@ -62,7 +65,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 ## Fonctionnalités
 
 - **Navigation** : onglets, historique, fil d'Ariane cliquable, saisie de chemin avec complétion (`%VAR%`, `~` et `shell:` acceptés), favoris, lecteurs avec jauge d'espace, éléments récents.
-- **Recherche sur tous les disques** (Ctrl+K) : un service Windows indexe les noms des fichiers des disques NTFS et répond pendant la frappe. À activer une fois dans Réglages → Général (Windows demande les droits administrateur) ; chacun ne voit que les dossiers qu'il a le droit d'ouvrir.
+- **Recherche sur tous les disques** (Ctrl+K) : un service Windows indexe les noms des fichiers des disques NTFS et répond pendant la frappe. Option de l'installateur, ou Réglages → Général (Windows demande les droits administrateur) ; chacun ne voit que les dossiers qu'il a le droit d'ouvrir.
 - **Trois vues** : détails (colonnes triables, largeur réglable, colonne « Créé », regroupement par type, date ou taille), grille de miniatures, colonnes à la macOS.
 - **Taille des dossiers**, calculée en arrière-plan et comptée dans la taille de la sélection.
 - **Aperçu** : images, texte et code, métadonnées (dimensions, appareil photo, durée, artiste, auteur, pages) et mots-clés.
@@ -73,7 +76,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 
 ## Remplacer l'Explorateur Windows
 
-Réglages → Général → **Explorateur par défaut**. Les dossiers, les lecteurs et Win+E s'ouvrent alors dans Swift Explorer, pour votre compte uniquement. La Corbeille, Ce PC et le Panneau de configuration restent confiés à l'Explorateur Windows. Désactivez le même réglage pour revenir en arrière ; la désinstallation le fait aussi.
+Option de l'installateur, ou Réglages → Général → **Explorateur par défaut**. Les dossiers, les lecteurs et Win+E s'ouvrent alors dans Swift Explorer, pour votre compte uniquement. Restent à l'Explorateur Windows : son icône dans la barre des tâches (épinglez Swift Explorer à la place), « Afficher dans le dossier » des autres programmes, la Corbeille, Ce PC et le Panneau de configuration. Désactivez le même réglage pour revenir en arrière ; la désinstallation le fait aussi.
 
 ## Toujours prêt
 
@@ -81,7 +84,9 @@ Après la fermeture de sa dernière fenêtre, Swift Explorer reste en mémoire (
 
 ## Mises à jour
 
-Swift Explorer vérifie toutes les 6 heures environ si une nouvelle version est publiée ici. Elle est téléchargée en arrière-plan puis installée au lancement suivant, sans rien vous demander. Désactivable dans Réglages → Général.
+Le service Swift Explorer, installé avec le programme, vérifie toutes les 6 heures environ si une nouvelle version est publiée ici, puis la télécharge et l'installe, sans rien vous demander : la fenêtre suivante s'ouvre dans la nouvelle version. Désactivable dans Réglages → Général (droits administrateur demandés).
+
+Version portable : la nouvelle version est téléchargée en arrière-plan puis installée au lancement suivant.
 
 Chaque version est **signée** : une mise à jour dont la signature ne correspond pas est rejetée. Aucune autre donnée n'est envoyée : pas de télémétrie, pas de compte.
 
@@ -97,7 +102,7 @@ Le message « Signature and comment signature verified » et le commentaire `swi
 
 ## Désinstaller
 
-**Paramètres de Windows → Applications → Applications installées → Swift Explorer → Désinstaller.** Tout est défait : l'Explorateur Windows redevient l'explorateur par défaut, le lancement avec Windows et le service de recherche sont retirés, ainsi que le raccourci et le programme. Vos réglages sont gardés ou supprimés, au choix.
+**Paramètres de Windows → Applications → Applications installées → Swift Explorer → Désinstaller.** Tout est défait : l'Explorateur Windows redevient l'explorateur par défaut, le lancement avec Windows et le service sont retirés, ainsi que les raccourcis et le programme. Vos réglages (`%APPDATA%\SwiftExplorer`) sont gardés.
 
 Version portable : désactivez **Explorateur par défaut** et **Lancer avec Windows** dans les réglages, quittez Swift Explorer (icône de notification → Quitter), puis supprimez `swift-explorer.exe` et les dossiers `%APPDATA%\SwiftExplorer` (réglages, thèmes, modules) et `%LOCALAPPDATA%\SwiftExplorer` (mises à jour).
 
