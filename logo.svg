@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="256" height="256" role="img" aria-label="Swift Explorer">
+  <!-- Même géométrie que crates/app/src/logo.rs (icône de l'exécutable). -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7cc4ff"/>
+      <stop offset="1" stop-color="#316cd6"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="94" height="94" rx="24" fill="url(#tile)"/>
+  <g fill="#ffffff">
+    <rect x="33" y="27" width="25" height="18" rx="6"/>
+    <rect x="33" y="36" width="53" height="39" rx="7"/>
+    <rect x="12" y="47" width="15" height="6" rx="3"/>
+    <rect x="17" y="59" width="10" height="6" rx="3"/>
+  </g>
+</svg>
