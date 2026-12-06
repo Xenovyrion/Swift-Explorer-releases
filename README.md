@@ -49,10 +49,12 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Ctrl+K | Rechercher sur tous les disques (option de l'installateur ou Réglages → Général) |
 | Ctrl+T · Ctrl+W · Ctrl+Tab | Nouvel onglet · fermer l'onglet · onglet suivant |
 | Ctrl+1 · Ctrl+2 · Ctrl+3 | Vue détails · grille · colonnes |
+| Ctrl+\ · Tab | Double volet · passer à l'autre volet |
 | Espace | Aperçu en grand (Quick Look) |
 | Alt+P | Afficher / masquer le panneau d'aperçu |
 | Ctrl+C · Ctrl+X · Ctrl+V | Copier, couper, coller |
-| F2 | Renommer |
+| F2 | Renommer (plusieurs éléments : renommage par lot) |
+| Ctrl+Maj+C · Alt+Entrée | Copier le chemin · Propriétés |
 | Suppr · Maj+Suppr | Corbeille · supprimer définitivement |
 | Ctrl+Z | Annuler la dernière opération |
 | Ctrl+H | Afficher les fichiers cachés |
@@ -69,7 +71,10 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Trois vues** : détails (colonnes triables, largeur réglable, colonne « Créé », regroupement par type, date ou taille), grille de miniatures, colonnes à la macOS.
 - **Taille des dossiers**, calculée en arrière-plan et comptée dans la taille de la sélection.
 - **Aperçu** : images, texte et code, métadonnées (dimensions, appareil photo, durée, artiste, auteur, pages) et mots-clés.
-- **Fichiers** : copier, couper, coller, glisser-déposer (y compris depuis l'Explorateur Windows et le bureau), renommer, nouveau dossier, corbeille, annulation.
+- **Fichiers** : copier, couper, coller, glisser-déposer (y compris depuis l'Explorateur Windows et le bureau), sélection au lasso, renommer, renommage par lot (modèle numéroté, rechercher / remplacer, casse, aperçu), nouveau dossier, corbeille, annulation.
+- **Double volet** (Ctrl+\) : deux dossiers côte à côte, glisser de l'un à l'autre.
+- **Archives** : .zip, .7z, .rar, .tar, .tar.gz, .cab… s'ouvrent comme des dossiers, avec aperçu ; extraction par glisser-déposer ou Ctrl+C ; archives protégées par mot de passe. Les .zip (et les .7z et .tar si [7-Zip](https://7-zip.org) est installé) se modifient comme des dossiers. « Compresser… » choisit le format, le niveau, le mot de passe (AES-256) et le découpage en volumes.
+- **Réseau** : connecter un lecteur réseau, parcourir les partages d'un serveur (`\\serveur`).
 - **Thèmes** : Crépuscule (par défaut), Atelier, Studio, Papier et Contraste élevé. Réglages → Apparence → « Ouvrir le dossier des thèmes » pour les modifier : chaque enregistrement est appliqué dans la seconde.
 - **Modules** : des commandes supplémentaires peuvent être ajoutées au menu « … » par de simples fichiers texte (Réglages → Modules). Un module n'est actif qu'une fois activé par vous.
 - **Nouveautés** : Réglages → Nouveautés affiche les notes de chaque version.
