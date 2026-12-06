@@ -24,9 +24,11 @@
 
 ## Installation
 
-1. Téléchargez **`swift-explorer.exe`** depuis la [dernière version](https://github.com/Xenovyrion/Swift-Explorer-releases/releases/latest).
-2. Placez-le dans un dossier qui vous appartient, par exemple `%LOCALAPPDATA%\Programs\Swift Explorer` (un dossier modifiable permet les mises à jour automatiques).
-3. Lancez-le. Aucune installation, aucun droit administrateur.
+1. Téléchargez **`SwiftExplorer-Setup.exe`** depuis la [dernière version](https://github.com/Xenovyrion/Swift-Explorer-releases/releases/latest).
+2. Lancez-le et répondez **Oui** : Swift Explorer s'installe pour votre compte (dans `%LOCALAPPDATA%\Programs\Swift Explorer`), avec un raccourci dans le menu Démarrer, puis s'ouvre. Aucun droit administrateur.
+3. Les mises à jour sont ensuite automatiques.
+
+Version portable, sans installation : téléchargez plutôt `swift-explorer.exe` et lancez-le depuis le dossier de votre choix (modifiable, pour les mises à jour).
 
 **Configuration requise** : Windows 10 ou 11, 64 bits. Sur Windows 10, installez la police [Segoe Fluent Icons](https://aka.ms/SegoeFluentIcons) pour afficher les icônes.
 
@@ -40,7 +42,9 @@
 | Retour arrière · Alt+← | Dossier précédent |
 | Alt+↑ | Dossier parent |
 | Ctrl+L | Saisir un chemin (Tab complète) |
-| Ctrl+F · Ctrl+K | Rechercher (Entrée : chercher aussi dans les sous-dossiers) |
+| Ctrl+F | Filtrer le dossier (Entrée : chercher aussi dans les sous-dossiers) |
+| Ctrl+K | Rechercher sur tous les disques (à activer dans Réglages → Général) |
+| Ctrl+T · Ctrl+W · Ctrl+Tab | Nouvel onglet · fermer l'onglet · onglet suivant |
 | Ctrl+1 · Ctrl+2 · Ctrl+3 | Vue détails · grille · colonnes |
 | Espace | Aperçu en grand (Quick Look) |
 | Alt+P | Afficher / masquer le panneau d'aperçu |
@@ -58,16 +62,18 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 ## Fonctionnalités
 
 - **Navigation** : onglets, historique, fil d'Ariane cliquable, saisie de chemin avec complétion (`%VAR%`, `~` et `shell:` acceptés), favoris, lecteurs avec jauge d'espace, éléments récents.
-- **Trois vues** : détails (colonnes triables), grille de miniatures, colonnes à la macOS.
+- **Recherche sur tous les disques** (Ctrl+K) : un service Windows indexe les noms des fichiers des disques NTFS et répond pendant la frappe. À activer une fois dans Réglages → Général (Windows demande les droits administrateur) ; chacun ne voit que les dossiers qu'il a le droit d'ouvrir.
+- **Trois vues** : détails (colonnes triables, largeur réglable, colonne « Créé », regroupement par type, date ou taille), grille de miniatures, colonnes à la macOS.
+- **Taille des dossiers**, calculée en arrière-plan et comptée dans la taille de la sélection.
 - **Aperçu** : images, texte et code, métadonnées (dimensions, appareil photo, durée, artiste, auteur, pages) et mots-clés.
-- **Fichiers** : copier, couper, coller, glisser-déposer (y compris depuis et vers l'Explorateur Windows et le bureau), renommer, nouveau dossier, corbeille, annulation.
+- **Fichiers** : copier, couper, coller, glisser-déposer (y compris depuis l'Explorateur Windows et le bureau), renommer, nouveau dossier, corbeille, annulation.
 - **Thèmes** : Crépuscule (par défaut), Atelier, Studio, Papier et Contraste élevé. Réglages → Apparence → « Ouvrir le dossier des thèmes » pour les modifier : chaque enregistrement est appliqué dans la seconde.
 - **Modules** : des commandes supplémentaires peuvent être ajoutées au menu « … » par de simples fichiers texte (Réglages → Modules). Un module n'est actif qu'une fois activé par vous.
 - **Nouveautés** : Réglages → Nouveautés affiche les notes de chaque version.
 
 ## Remplacer l'Explorateur Windows
 
-Réglages → Général → **Explorateur par défaut**. Les dossiers, les lecteurs et Win+E s'ouvrent alors dans Swift Explorer, pour votre compte uniquement. La Corbeille, Ce PC et le Panneau de configuration restent confiés à l'Explorateur Windows. Désactivez le même réglage pour revenir en arrière.
+Réglages → Général → **Explorateur par défaut**. Les dossiers, les lecteurs et Win+E s'ouvrent alors dans Swift Explorer, pour votre compte uniquement. La Corbeille, Ce PC et le Panneau de configuration restent confiés à l'Explorateur Windows. Désactivez le même réglage pour revenir en arrière ; la désinstallation le fait aussi.
 
 ## Toujours prêt
 
@@ -91,9 +97,9 @@ Le message « Signature and comment signature verified » et le commentaire `swi
 
 ## Désinstaller
 
-1. Dans les réglages, désactivez **Explorateur par défaut** et **Lancer avec Windows** s'ils sont activés.
-2. Quittez Swift Explorer (icône de notification → Quitter).
-3. Supprimez `swift-explorer.exe`, ainsi que les dossiers `%APPDATA%\SwiftExplorer` (réglages, thèmes, modules) et `%LOCALAPPDATA%\SwiftExplorer` (mises à jour).
+**Paramètres de Windows → Applications → Applications installées → Swift Explorer → Désinstaller.** Tout est défait : l'Explorateur Windows redevient l'explorateur par défaut, le lancement avec Windows et le service de recherche sont retirés, ainsi que le raccourci et le programme. Vos réglages sont gardés ou supprimés, au choix.
+
+Version portable : désactivez **Explorateur par défaut** et **Lancer avec Windows** dans les réglages, quittez Swift Explorer (icône de notification → Quitter), puis supprimez `swift-explorer.exe` et les dossiers `%APPDATA%\SwiftExplorer` (réglages, thèmes, modules) et `%LOCALAPPDATA%\SwiftExplorer` (mises à jour).
 
 ## Signaler un problème
 
