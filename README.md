@@ -10,12 +10,36 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Xenovyrion/Swift-Explorer-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Xenovyrion/Swift-Explorer-releases?label=version&color=7cc4ff" alt="Dernière version"></a>
+  <a href="https://github.com/Xenovyrion/Swift-Explorer-releases/releases"><img src="https://img.shields.io/github/downloads/Xenovyrion/Swift-Explorer-releases/total?label=t%C3%A9l%C3%A9chargements&color=3fb6e3" alt="Téléchargements"></a>
+  <a href="https://github.com/Xenovyrion/Swift-Explorer-releases/releases/latest"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FXenovyrion%2FSwift-Explorer-releases%2Fbadges%2Fvirustotal.json" alt="Analyse VirusTotal"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?logo=windows11&logoColor=white" alt="Windows 10 et 11">
+  <img src="https://img.shields.io/badge/Rust-1.94-b7410e?logo=rust&logoColor=white" alt="Rust 1.94">
+  <img src="https://img.shields.io/badge/GPUI-0.2-8c8fff" alt="GPUI 0.2">
+  <img src="https://img.shields.io/badge/t%C3%A9l%C3%A9m%C3%A9trie-aucune-2ea44f" alt="Aucune télémétrie">
+</p>
+
+<p align="center">
   <a href="https://github.com/Xenovyrion/Swift-Explorer-releases/releases/latest"><b>⬇ Télécharger la dernière version</b></a>
+  &nbsp;·&nbsp; <a href="#fonctionnalités">Fonctionnalités</a>
+  &nbsp;·&nbsp; <a href="#premiers-pas">Raccourcis</a>
+  &nbsp;·&nbsp; <a href="#signaler-un-problème">Signaler un problème</a>
 </p>
 
 ---
 
 ## Pourquoi Swift Explorer ?
+
+| | |
+|---|---|
+| ⚡ **Instantané** | 100 000 fichiers affichés en moins de 10 ms ; listage, tri, miniatures, recherche et copies en arrière-plan : la fenêtre ne gèle jamais. |
+| 🪟 **Moderne** | Verre dépoli, onglets verticaux, double volet, aperçu de presque tout sans ouvrir de programme. |
+| 🎨 **Personnalisable** | Thèmes, couleurs, polices, fond, raccourcis, barre d'outils ; chaque fonction se désactive. |
+| 🧰 **Outillé** | Archives et serveurs SFTP/FTP comme des dossiers, renommage par lot, espace disque, doublons, synchronisation. |
+| 🔒 **Respectueux** | Aucune télémétrie, aucun compte ; versions signées, journaux de diagnostic anonymisés. |
+
+<details>
+<summary><b>En détail</b></summary>
 
 - **Instantané** : un dossier de 100 000 fichiers affiche ses premières lignes en moins de 10 ms. Le listage, le tri, les miniatures, la recherche et les copies tournent en arrière-plan : la fenêtre ne gèle jamais.
 - **Moderne** : fenêtre en verre dépoli, onglets verticaux, double volet, aperçu de presque tout (photos, PDF, documents Office, code, musique et vidéo) sans ouvrir de programme.
@@ -23,6 +47,8 @@
 - **Compatible** : copier-coller et glisser-déposer avec l'Explorateur Windows, menu contextuel de Windows (Ouvrir avec, 7-Zip…), corbeille, Ctrl+Z.
 - **Outillé** : archives comme des dossiers, serveurs SFTP et FTP comme des dossiers, renommage par lot, analyse de l'espace disque, doublons, comparaison et synchronisation de dossiers, « Qui utilise ce fichier ? », redimensionnement d'images, texte des images.
 - **Respectueux** : aucune télémétrie, aucun compte ; en dehors des serveurs que vous ouvrez, seule la recherche de mises à jour contacte Internet.
+
+</details>
 
 ## Installation
 
@@ -41,6 +67,9 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 
 ## Premiers pas
 
+<details open>
+<summary><b>Raccourcis essentiels</b> (tous modifiables)</summary>
+
 | Touche | Action |
 |---|---|
 | Entrée · double-clic | Ouvrir |
@@ -50,7 +79,8 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Ctrl+F | Filtrer le dossier (Entrée : chercher aussi dans les sous-dossiers) |
 | Ctrl+K | Rechercher sur tous les disques (option de l'installateur ou Réglages → Général) |
 | Ctrl+T · Ctrl+W · Ctrl+Tab | Nouvel onglet · fermer l'onglet · onglet suivant |
-| Ctrl+Maj+T | Dupliquer l'onglet |
+| Ctrl+Maj+T · Ctrl+N | Rouvrir l'onglet fermé · nouvelle fenêtre |
+| Ctrl+Maj+N · Ctrl+Alt+N | Nouveau dossier · nouveau dossier avec la sélection |
 | Ctrl+Alt+Pg. suiv. · Pg. préc. | Espace de travail suivant · précédent |
 | Ctrl+1 · Ctrl+2 · Ctrl+3 | Vue détails · grille · colonnes |
 | Ctrl+Maj+S (ou Ctrl+\) · Tab | Double volet · passer à l'autre volet |
@@ -69,6 +99,8 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Ctrl+Maj+P | Palette de commandes |
 | Ctrl+, | Réglages |
 
+</details>
+
 Tous les raccourcis se modifient dans Réglages → Raccourcis clavier.
 
 Pour ouvrir un serveur, tapez son adresse dans la barre d'adresse (Ctrl+L) : `sftp://utilisateur@serveur`, `ftp://…` ou `ftps://…`.
@@ -82,9 +114,9 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 ### Navigation
 - **Onglets verticaux** à gauche, avec un titre personnalisé (double-clic) ; clic du milieu sur un dossier pour l'ouvrir dans un nouvel onglet.
 - **Double volet** (Ctrl+Maj+S) : deux dossiers côte à côte, chacun avec son adresse, sa recherche et son historique ; glissez de l'un à l'autre, ou Maj+F5 (copier) et F6 (déplacer) ; l'aperçu suit le volet actif ; la séparation se déplace à la souris.
-- **Onglets** réordonnés en les glissant, dupliqués (Ctrl+Maj+T) et rouverts au lancement, regroupés en **espaces de travail** nommés ; la fenêtre rouvre à sa place et à sa taille.
-- **Fil d'Ariane** cliquable et **saisie de chemin** avec complétion (Tab), `%VAR%`, `~` et `shell:` acceptés.
-- **Historique** précédent / suivant, boutons latéraux de la souris compris ; Alt+↑ remonte au parent et resélectionne le dossier quitté.
+- **Onglets** réordonnés en les glissant, dupliqués, **épinglés** (en tête, protégés de Ctrl+W), rouverts après fermeture (Ctrl+Maj+T) et au lancement, regroupés en **espaces de travail** nommés ; la fenêtre rouvre à sa place et à sa taille.
+- **Fil d'Ariane** cliquable (la flèche › liste les sous-dossiers, on peut y déposer des fichiers) et **saisie de chemin** avec complétion (Tab), `%VAR%`, `~` et `shell:` acceptés.
+- **Historique** précédent / suivant, boutons latéraux de la souris compris, liste au clic droit, clic du milieu → nouvel onglet ; en revenant, la sélection et le défilement sont retrouvés ; Alt+↑ remonte au parent et resélectionne le dossier quitté.
 - **Barre latérale** redimensionnable, sections repliables d'un clic sur leur titre : favoris (glissez-y un dossier pour l'épingler), éléments récents, recherches enregistrées, serveurs, lecteurs avec jauge d'espace libre, réseau, et **arborescence des dossiers** qui suit le dossier ouvert.
 - **Navigation synchronisée** du double volet (bouton en forme de maillon) : l'autre volet entre dans les mêmes sous-dossiers et remonte avec le premier.
 
@@ -115,7 +147,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Métadonnées** : dimensions, appareil photo et réglages de prise de vue, durée, artiste, album, auteur, nombre de pages ; mots-clés.
 
 ### Fichiers
-- Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso**.
+- Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso** ; pendant un glisser, un dossier ou un onglet survolé s'ouvre et la liste défile près de son bord ; Alt en lâchant propose déplacer, copier ou créer des raccourcis.
 - Copies et déplacements en arrière-plan, avec progression et annulation ; en cas de conflit, les deux versions sont comparées et vous choisissez (garder les deux, remplacer, ignorer).
 - Corbeille, suppression définitive (Maj+Suppr), **annuler sur 50 niveaux** (Ctrl+Z), rétablir (Ctrl+Y) et historique des opérations.
 - **Dossiers surveillés** : ce qu'un autre programme crée, renomme ou supprime apparaît aussitôt, sans perdre la sélection.
@@ -154,7 +186,11 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Raccourcis clavier** tous modifiables, y compris à deux touches (Ctrl+K puis Ctrl+T) ; **palette de commandes** (Ctrl+Maj+P).
 - **Barre d'outils** personnalisable : ajouter, ordonner, retirer les boutons.
 - **Menu du clic droit** de Swift Explorer, rapide et clair ; le menu complet de Windows (Ouvrir avec, Envoyer vers, 7-Zip…) reste à un clic, ou Maj+clic droit.
-- **Fonctionnalités activables une à une** (Réglages → Fonctions) : archives, aperçu en grand, double volet, lasso, clic lent, filtrage à la frappe, éléments récents, taille des dossiers, miniatures, onglets rouverts au lancement, glisser vers d'autres programmes, état Git.
+- **Fonctionnalités activables une à une** (Réglages → Fonctions), rangées par catégorie et expliquées :
+  - *Navigation et onglets* : double volet, onglets rouverts au lancement, archives comme des dossiers, éléments récents, état Git ;
+  - *Affichage* : extensions des noms, aperçu en grand, miniatures, taille des dossiers ;
+  - *Sélection et saisie* : cases à cocher, lasso, renommer d'un clic, filtrer en tapant ;
+  - *Glisser-déposer* : ouverture au survol, menu Alt au dépôt, glisser vers d'autres programmes.
 - **Modules** : des commandes supplémentaires ajoutées au menu par de simples fichiers texte ; un module n'est actif qu'une fois activé par vous.
 
 ### Intégration à Windows
@@ -207,8 +243,19 @@ Tout reste sur votre ordinateur :
 | `%APPDATA%\SwiftExplorer` | Réglages, raccourcis, thèmes et modules personnels, modèles « Nouveau », empreintes des serveurs acceptés |
 | Gestionnaire d'identification de Windows | Mots de passe des serveurs, seulement si vous avez coché « Se souvenir du mot de passe » ; retirer le serveur de la barre latérale les efface |
 | Le fichier lui-même (disques NTFS) | Étiquettes de couleur, qui suivent le fichier quand il est copié ou déplacé |
-| `%LOCALAPPDATA%\SwiftExplorer` | Mise à jour en attente (version portable) |
+| `%LOCALAPPDATA%\SwiftExplorer` | Mise à jour en attente (version portable), journaux de diagnostic anonymisés (`logs`) |
 
 ## Signaler un problème
 
-Ouvrez une [issue](https://github.com/Xenovyrion/Swift-Explorer-releases/issues) en indiquant votre version (Réglages → Nouveautés) et ce qui s'est passé. Ce dépôt ne contient que les versions publiées ; le code source est privé.
+Le plus simple : **Réglages → Mises à jour → Signaler un problème → Signaler**. Une page GitHub s'ouvre, préremplie avec votre version et la fin du journal de diagnostic ; complétez ce qui s'est passé, relisez, envoyez. « Copier le diagnostic » le met dans le presse-papiers pour un courriel ; « Journaux » ouvre le dossier.
+
+**Après un plantage**, Swift Explorer le signale au lancement suivant et propose **Signaler sur GitHub** avec le rapport.
+
+**Rien de personnel n'y figure** : le journal (`%LOCALAPPDATA%\SwiftExplorer\logs`, 2 Mo au plus) remplace à l'écriture les chemins, noms de fichiers et de dossiers, adresses de serveurs, nom d'utilisateur et nom de l'ordinateur par des marques neutres :
+
+```
+INFO dossier chargé path=<masqué> entries=19 first_paint_ms=17.9
+WARN lecture de C:\<chemin>: accès refusé
+```
+
+Rien n'est envoyé sans vous : c'est vous qui relisez et validez la page GitHub. Vous pouvez aussi ouvrir une [issue](https://github.com/Xenovyrion/Swift-Explorer-releases/issues) vous-même. Ce dépôt ne contient que les versions publiées ; le code source est privé.
