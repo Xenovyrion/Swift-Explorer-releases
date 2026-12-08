@@ -1,0 +1,46 @@
+# Dépôt public (Swift-Explorer-releases) : chaque signalement ouvert ici est
+# recopié dans le dépôt privé du code, avec l'étiquette « signalement ».
+#
+# Secret à créer dans CE dépôt (public) :
+# - PRIVATE_ISSUES_TOKEN : jeton GitHub « fine-grained » limité au dépôt privé
+#   Xenovyrion/Swift-Explorer, permission « Issues : Read and write » seulement.
+# Sans ce secret, le workflow ne fait rien.
+#
+# Le texte du signalement est passé par variables d'environnement (jamais
+# inséré dans le script) : un titre piégé ne peut rien exécuter.
+name: Transmettre les signalements
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  forward:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Copier dans le dépôt privé
+        env:
+          GH_TOKEN: ${{ secrets.PRIVATE_ISSUES_TOKEN }}
+          TITLE: ${{ github.event.issue.title }}
+          BODY: ${{ github.event.issue.body }}
+          URL: ${{ github.event.issue.html_url }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "PRIVATE_ISSUES_TOKEN absent : signalement non transmis."
+            exit 0
+          fi
+          printf '%s\n\n---\nSignalement public : %s\n' "$BODY" "$URL" > body.md
+          gh issue create -R Xenovyrion/Swift-Explorer \
+            --title "$TITLE" --body-file body.md --label signalement
+
+      - name: Prévenir l'auteur
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" -R "$GITHUB_REPOSITORY" \
+            --body "Merci ! Le signalement est transmis au développeur."
