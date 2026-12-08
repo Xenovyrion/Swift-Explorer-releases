@@ -79,7 +79,7 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Ctrl+F | Filtrer le dossier (Entrée : chercher aussi dans les sous-dossiers) |
 | Ctrl+K | Rechercher sur tous les disques (option de l'installateur ou Réglages → Général) |
 | Ctrl+T · Ctrl+W · Ctrl+Tab | Nouvel onglet · fermer l'onglet · onglet suivant |
-| Ctrl+Maj+T · Ctrl+N | Rouvrir l'onglet fermé · nouvelle fenêtre |
+| Ctrl+Maj+T · Ctrl+N | Rouvrir l'onglet ou l'espace fermé · nouvelle fenêtre |
 | Ctrl+Maj+N · Ctrl+Alt+N | Nouveau dossier · nouveau dossier avec la sélection |
 | Ctrl+Alt+Pg. suiv. · Pg. préc. | Espace de travail suivant · précédent |
 | Ctrl+1 · Ctrl+2 · Ctrl+3 | Vue détails · grille · colonnes |
