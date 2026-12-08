@@ -21,7 +21,8 @@
 - **Moderne** : fenêtre en verre dépoli, onglets verticaux, double volet, aperçu de presque tout (photos, PDF, documents Office, code, musique et vidéo) sans ouvrir de programme.
 - **Personnalisable** : thèmes, couleurs, polices, fond de fenêtre, raccourcis, barre d'outils, réglages par dossier ; chaque fonctionnalité peut être désactivée.
 - **Compatible** : copier-coller et glisser-déposer avec l'Explorateur Windows, menu contextuel de Windows (Ouvrir avec, 7-Zip…), corbeille, Ctrl+Z.
-- **Outillé** : archives comme des dossiers, renommage par lot, « Qui utilise ce fichier ? », redimensionnement d'images, texte des images.
+- **Outillé** : archives comme des dossiers, serveurs SFTP et FTP comme des dossiers, renommage par lot, analyse de l'espace disque, doublons, comparaison et synchronisation de dossiers, « Qui utilise ce fichier ? », redimensionnement d'images, texte des images.
+- **Respectueux** : aucune télémétrie, aucun compte ; en dehors des serveurs que vous ouvrez, seule la recherche de mises à jour contacte Internet.
 
 ## Installation
 
@@ -49,8 +50,11 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Ctrl+F | Filtrer le dossier (Entrée : chercher aussi dans les sous-dossiers) |
 | Ctrl+K | Rechercher sur tous les disques (option de l'installateur ou Réglages → Général) |
 | Ctrl+T · Ctrl+W · Ctrl+Tab | Nouvel onglet · fermer l'onglet · onglet suivant |
+| Ctrl+Maj+T | Dupliquer l'onglet |
+| Ctrl+Alt+Pg. suiv. · Pg. préc. | Espace de travail suivant · précédent |
 | Ctrl+1 · Ctrl+2 · Ctrl+3 | Vue détails · grille · colonnes |
-| Ctrl+\ · Tab | Double volet · passer à l'autre volet |
+| Ctrl+Maj+S (ou Ctrl+\) · Tab | Double volet · passer à l'autre volet |
+| Maj+F5 · F6 | Copier · déplacer vers l'autre volet |
 | Espace | Aperçu en grand (Quick Look) |
 | Alt+P | Afficher / masquer le panneau d'aperçu |
 | Ctrl+C · Ctrl+X · Ctrl+V | Copier, couper, coller |
@@ -58,12 +62,16 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | F2 | Renommer (plusieurs éléments : renommage par lot) |
 | Ctrl+Maj+C · Alt+Entrée | Copier le chemin · Propriétés |
 | Suppr · Maj+Suppr | Corbeille · supprimer définitivement |
-| Ctrl+Z | Annuler la dernière opération |
+| Ctrl+A · Ctrl+Maj+A · Ctrl+I | Tout sélectionner · sélectionner par motif (`*.jpg; *.png`) · inverser la sélection |
+| Ctrl+Z · Ctrl+Y | Annuler · rétablir (50 opérations, historique dans la palette) |
 | Ctrl+H | Afficher les fichiers cachés |
+| Ctrl+molette | Taille des vignettes (vue grille) |
 | Ctrl+Maj+P | Palette de commandes |
 | Ctrl+, | Réglages |
 
 Tous les raccourcis se modifient dans Réglages → Raccourcis clavier.
+
+Pour ouvrir un serveur, tapez son adresse dans la barre d'adresse (Ctrl+L) : `sftp://utilisateur@serveur`, `ftp://…` ou `ftps://…`.
 
 La recherche ignore la casse et les accents (« ete » trouve « Été ») et tolère les lettres manquantes (« rppor » trouve « rapport ») ; `ext:pdf,docx` limite aux extensions données.
 
@@ -73,16 +81,18 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 
 ### Navigation
 - **Onglets verticaux** à gauche, avec un titre personnalisé (double-clic) ; clic du milieu sur un dossier pour l'ouvrir dans un nouvel onglet.
-- **Double volet** (Ctrl+\) : deux dossiers côte à côte, chacun avec son adresse, sa recherche et son historique ; glissez de l'un à l'autre pour copier ou déplacer.
+- **Double volet** (Ctrl+Maj+S) : deux dossiers côte à côte, chacun avec son adresse, sa recherche et son historique ; glissez de l'un à l'autre, ou Maj+F5 (copier) et F6 (déplacer) ; l'aperçu suit le volet actif ; la séparation se déplace à la souris.
+- **Onglets** réordonnés en les glissant, dupliqués (Ctrl+Maj+T) et rouverts au lancement, regroupés en **espaces de travail** nommés ; la fenêtre rouvre à sa place et à sa taille.
 - **Fil d'Ariane** cliquable et **saisie de chemin** avec complétion (Tab), `%VAR%`, `~` et `shell:` acceptés.
 - **Historique** précédent / suivant, boutons latéraux de la souris compris ; Alt+↑ remonte au parent et resélectionne le dossier quitté.
-- **Barre latérale** : favoris (glissez-y un dossier pour l'épingler), éléments récents, lecteurs avec jauge d'espace libre, réseau.
+- **Barre latérale** redimensionnable, sections repliables d'un clic sur leur titre : favoris (glissez-y un dossier pour l'épingler), éléments récents, recherches enregistrées, serveurs, lecteurs avec jauge d'espace libre, réseau, et **arborescence des dossiers** qui suit le dossier ouvert.
+- **Navigation synchronisée** du double volet (bouton en forme de maillon) : l'autre volet entre dans les mêmes sous-dossiers et remonte avec le premier.
 
 ### Affichage
 - **Trois vues** : détails, grille de vignettes (taille réglable à Ctrl+molette) et colonnes à la macOS.
 - **Colonnes** triables et redimensionnables (Modifié, Créé, Type, Taille) ; **regroupement** par type, date ou taille.
 - **Taille des dossiers**, calculée en arrière-plan et comptée dans la taille de la sélection.
-- **Miniatures** des images, vidéos et documents, chargées seulement pour ce qui est à l'écran.
+- **Miniatures** des images, vidéos et documents (au choix : aucune, images et vidéos, tous les types), chargées seulement pour ce qui est à l'écran ; textures et images HDR (TGA, DDS, EXR, HDR) comprises.
 - **Réglages par dossier** : chaque dossier retient sa vue et son tri, et peut avoir sa propre couleur d'accent.
 - Densité des lignes (compacte, standard, confortable), fichiers cachés (Ctrl+H), éléments coupés grisés jusqu'au collage.
 
@@ -90,6 +100,8 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Filtre instantané** du dossier (Ctrl+F, ou tapez simplement des lettres) ; Entrée cherche aussi dans les sous-dossiers.
 - **Recherche sur tous les disques** (Ctrl+K) : un service Windows indexe les noms de fichiers des disques NTFS et répond pendant la frappe ; chacun ne voit que ce qu'il a le droit d'ouvrir.
 - Casse et accents ignorés (« ete » trouve « Été »), lettres manquantes tolérées (« rppor » trouve « rapport »), `ext:pdf,docx` pour filtrer par extension.
+- **Recherche avancée** : `type:image`, `taille:>10mo`, `modifié:semaine`, `tag:rouge`, `-mot` pour exclure, `"deux mots"` pour une phrase exacte ; **recherches enregistrées** dans la barre latérale.
+- **Dans le contenu** : `contient:facture` lit le texte des fichiers, y compris Word, Excel, PowerPoint, OpenDocument et PDF.
 
 ### Aperçu
 - **Panneau d'aperçu** à droite (Alt+P) et **aperçu en grand** (Espace, ← → pour passer au voisin) :
@@ -105,11 +117,16 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 ### Fichiers
 - Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso**.
 - Copies et déplacements en arrière-plan, avec progression et annulation ; en cas de conflit, les deux versions sont comparées et vous choisissez (garder les deux, remplacer, ignorer).
-- Corbeille, suppression définitive (Maj+Suppr), **Ctrl+Z** pour annuler la dernière opération.
+- Corbeille, suppression définitive (Maj+Suppr), **annuler sur 50 niveaux** (Ctrl+Z), rétablir (Ctrl+Y) et historique des opérations.
+- **Dossiers surveillés** : ce qu'un autre programme crée, renomme ou supprime apparaît aussitôt, sans perdre la sélection.
+- **Étiquettes de couleur** rangées avec le fichier (disques NTFS) et filtre par étiquette ; **sélection par motif** (Ctrl+Maj+A, `*.jpg; *.png`) et inversion (Ctrl+I).
+- Opération refusée faute de droits : relancée en administrateur d'un clic. Fichier ouvert dans un autre programme : le message nomme ce programme (« ouvert dans Microsoft Word ») et propose de le fermer puis de réessayer.
 - Renommer (F2, ou clic lent sur le nom) ; **renommage par lot** : modèle numéroté, date de prise de vue des photos, nom du dossier, rechercher / remplacer (expressions régulières comprises), casse, numérotation par dossier, aperçu des nouveaux noms, annulable.
 - **Nouveau** : dossier, document texte, et vos propres **modèles** (fichiers ou arborescences complètes déposés dans le dossier des modèles).
 - **Coller comme fichier** (Ctrl+Maj+V) : le texte ou l'image du presse-papiers (une capture d'écran par exemple) devient un fichier.
-- Copier le chemin (Ctrl+Maj+C), Propriétés de Windows (Alt+Entrée), ouvrir un Terminal ou l'Explorateur Windows ici.
+- Copier le chemin (Ctrl+Maj+C, ou entre guillemets, `file://`, `\\?\`…), Propriétés de Windows (Alt+Entrée), ouvrir un Terminal ou l'Explorateur Windows ici.
+- **Partager** : la feuille de partage de Windows (courriel, Teams, Partage de proximité…).
+- **Glisser vers d'autres programmes** : bureau, Explorateur, courriel, éditeur.
 
 ### Archives
 - **.zip, .7z, .rar, .tar, .tar.gz, .cab** et archives découpées s'ouvrent comme des dossiers, avec aperçu, tri et filtre.
@@ -117,10 +134,19 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - Les .zip (et les .7z et .tar avec [7-Zip](https://7-zip.org)) se **modifient comme des dossiers** : ajouter, renommer, supprimer.
 - **Compresser** : format (.zip, .7z, .tar, .tar.gz), niveau, mot de passe (AES-256), noms chiffrés (.7z), découpage en volumes.
 
+### Serveurs
+- **SFTP, FTP et FTPS** : tapez `sftp://utilisateur@serveur/dossier` (ou `ftp://`, `ftps://`) dans la barre d'adresse et le serveur se parcourt comme un dossier : ouvrir, copier, coller, glisser-déposer, renommer, supprimer, avec la file de copie.
+- **Section « Serveurs »** dans la barre latérale : serveurs récents et épinglés, hôtes de `~/.ssh/config`, sites de **FileZilla** et **WinSCP** repris d'office ; clic droit → **Envoyer vers** un serveur.
+- Sécurité : clés SSH, agent SSH de Windows et Pageant ; empreinte du serveur à confirmer à la première connexion ; mots de passe retenus seulement sur demande, chiffrés dans le Gestionnaire d'identification de Windows ; avertissement quand un serveur FTP ne chiffre pas la connexion.
+
 ### Outils
 - **Qui utilise ce fichier ?** : les programmes qui gardent un fichier ou un dossier ouvert, avec « Fermer le programme » (il peut proposer d'enregistrer) ou « Forcer l'arrêt ».
 - **Redimensionner des images** : petite, moyenne, grande, 4K ou taille libre ; JPEG, PNG ou format d'origine ; copies à côté ou remplacement ; photos redressées.
 - **Copier le texte d'une image** (reconnaissance de caractères de Windows).
+- **Analyser l'espace** : taille de chaque dossier en barres ou en **carte**, plus gros fichiers ; un disque entier en une à deux secondes grâce à la table des fichiers NTFS.
+- **Doublons** : groupes de fichiers identiques (contenu vérifié), « Sélectionner les copies ».
+- **Comparer et synchroniser deux dossiers** (sens au choix, miroir, contenu), **comparer deux fichiers** octet par octet.
+- **Empreintes** SHA-256, SHA-1, MD5, SHA-512, CRC32, vérification d'une empreinte collée, fichier `.sha256` compatible avec `sha256sum`.
 
 ### Personnalisation
 - **Thèmes** : Crépuscule (par défaut), Atelier, Studio, Papier et Contraste élevé ; thèmes en fichiers texte, appliqués dans la seconde à chaque enregistrement.
@@ -128,18 +154,21 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Raccourcis clavier** tous modifiables, y compris à deux touches (Ctrl+K puis Ctrl+T) ; **palette de commandes** (Ctrl+Maj+P).
 - **Barre d'outils** personnalisable : ajouter, ordonner, retirer les boutons.
 - **Menu du clic droit** de Swift Explorer, rapide et clair ; le menu complet de Windows (Ouvrir avec, Envoyer vers, 7-Zip…) reste à un clic, ou Maj+clic droit.
-- **Fonctionnalités activables une à une** : archives, aperçu en grand, double volet, lasso, clic lent, filtrage à la frappe, éléments récents, taille des dossiers.
+- **Fonctionnalités activables une à une** (Réglages → Fonctions) : archives, aperçu en grand, double volet, lasso, clic lent, filtrage à la frappe, éléments récents, taille des dossiers, miniatures, onglets rouverts au lancement, glisser vers d'autres programmes, état Git.
 - **Modules** : des commandes supplémentaires ajoutées au menu par de simples fichiers texte ; un module n'est actif qu'une fois activé par vous.
 
 ### Intégration à Windows
 - **Explorateur par défaut** (option) : dossiers, lecteurs et Win+E s'ouvrent dans Swift Explorer.
 - **Toujours prêt** : reste en mémoire après la dernière fenêtre pour que la suivante s'ouvre instantanément ; icône dans la zone de notification ; lancement avec Windows en option.
 - **Réseau** : connecter un lecteur réseau, parcourir les partages d'un serveur (`\\serveur`).
+- **OneDrive, Dropbox, iCloud** : état de chaque fichier (en ligne, sur l'appareil, toujours conservé), « Toujours conserver » et « Libérer de l'espace ».
+- **Git** : branche dans le fil d'Ariane, état des fichiers modifiés.
+- **Lecteurs** : éjecter une clé ou un disque, monter une image ISO ou VHD.
 - **Mises à jour automatiques** et signées ; **Nouveautés** dans les réglages.
 
 ## Remplacer l'Explorateur Windows
 
-Option de l'installateur, ou Réglages → Général → **Explorateur par défaut**. Les dossiers, les lecteurs et Win+E s'ouvrent alors dans Swift Explorer, pour votre compte uniquement. Restent à l'Explorateur Windows : son icône dans la barre des tâches (épinglez Swift Explorer à la place), « Afficher dans le dossier » des autres programmes, la Corbeille, Ce PC et le Panneau de configuration. Désactivez le même réglage pour revenir en arrière ; la désinstallation le fait aussi.
+Option de l'installateur, ou Réglages → Général → **Explorateur par défaut**. Les dossiers, les lecteurs et Win+E s'ouvrent alors dans Swift Explorer, pour votre compte uniquement. Sur les versions de Windows 11 qui ignorent ce réglage pour Win+E, Swift Explorer intercepte lui-même le raccourci tant qu'il est prêt en arrière-plan. Restent à l'Explorateur Windows : son icône dans la barre des tâches (épinglez Swift Explorer à la place), « Afficher dans le dossier » des autres programmes, la Corbeille, Ce PC et le Panneau de configuration. Désactivez le même réglage pour revenir en arrière ; la désinstallation le fait aussi.
 
 ## Toujours prêt
 
@@ -168,6 +197,17 @@ Le message « Signature and comment signature verified » et le commentaire `swi
 **Paramètres de Windows → Applications → Applications installées → Swift Explorer → Désinstaller.** Tout est défait : l'Explorateur Windows redevient l'explorateur par défaut, le lancement avec Windows et le service sont retirés, ainsi que les raccourcis et le programme. Vos réglages (`%APPDATA%\SwiftExplorer`) sont gardés.
 
 Version portable : désactivez **Explorateur par défaut** et **Lancer avec Windows** dans les réglages, quittez Swift Explorer (icône de notification → Quitter), puis supprimez `swift-explorer.exe` et les dossiers `%APPDATA%\SwiftExplorer` (réglages, thèmes, modules) et `%LOCALAPPDATA%\SwiftExplorer` (mises à jour).
+
+## Vos données
+
+Tout reste sur votre ordinateur :
+
+| Emplacement | Contenu |
+|---|---|
+| `%APPDATA%\SwiftExplorer` | Réglages, raccourcis, thèmes et modules personnels, modèles « Nouveau », empreintes des serveurs acceptés |
+| Gestionnaire d'identification de Windows | Mots de passe des serveurs, seulement si vous avez coché « Se souvenir du mot de passe » ; retirer le serveur de la barre latérale les efface |
+| Le fichier lui-même (disques NTFS) | Étiquettes de couleur, qui suivent le fichier quand il est copié ou déplacé |
+| `%LOCALAPPDATA%\SwiftExplorer` | Mise à jour en attente (version portable) |
 
 ## Signaler un problème
 
