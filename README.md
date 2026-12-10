@@ -151,7 +151,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - Copies et déplacements en arrière-plan, avec progression et annulation ; en cas de conflit, les deux versions sont comparées et vous choisissez (garder les deux, remplacer, ignorer).
 - Corbeille, suppression définitive (Maj+Suppr), **annuler sur 50 niveaux** (Ctrl+Z), rétablir (Ctrl+Y) et historique des opérations.
 - **Dossiers surveillés** : ce qu'un autre programme crée, renomme ou supprime apparaît aussitôt, sans perdre la sélection.
-- **Étiquettes de couleur** rangées avec le fichier (disques NTFS) et filtre par étiquette ; **sélection par motif** (Ctrl+Maj+A, `*.jpg; *.png`) et inversion (Ctrl+I).
+- **Étiquettes de couleur** rangées avec le fichier (disques NTFS), posées au clavier (Alt+1 à Alt+7), visibles dans les résultats de recherche, et filtre par étiquette ; **sélection par motif** (Ctrl+Maj+A, `*.jpg; *.png`) et inversion (Ctrl+I).
 - Opération refusée faute de droits : relancée en administrateur d'un clic. Fichier ouvert dans un autre programme : le message nomme ce programme (« ouvert dans Microsoft Word ») et propose de le fermer puis de réessayer.
 - Renommer (F2, ou clic lent sur le nom) ; **renommage par lot** : modèle numéroté, date de prise de vue des photos, nom du dossier, rechercher / remplacer (expressions régulières comprises), casse, numérotation par dossier, aperçu des nouveaux noms, annulable.
 - **Nouveau** : dossier, document texte, et vos propres **modèles** (fichiers ou arborescences complètes déposés dans le dossier des modèles).
