@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "message": "3 alerte(s)",
   "label": "VirusTotal",
-  "color": "orange"
+  "color": "orange",
+  "message": "4 alerte(s)"
 }
