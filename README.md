@@ -145,7 +145,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
   - **lecture audio et vidéo** (MP3, FLAC, WAV, AAC, MP4, MOV, MKV…) avec barre de progression ;
   - **texte d'une image** lu par la reconnaissance de caractères de Windows, prêt à copier ;
   - contenu d'un fichier situé dans une archive.
-- **Métadonnées** : dimensions, appareil photo et réglages de prise de vue, durée, artiste, album, auteur, nombre de pages ; mots-clés.
+- **Métadonnées** : dimensions, appareil photo et réglages de prise de vue, durée, artiste, album, auteur, nombre de pages ; mots-clés, modifiables directement dans l'aperçu.
 
 ### Fichiers
 - Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso** ; pendant un glisser, un dossier ou un onglet survolé s'ouvre et la liste défile près de son bord ; Alt en lâchant propose déplacer, copier ou créer des raccourcis.
@@ -186,7 +186,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 
 ### Personnalisation
 - **Thèmes** : Crépuscule (par défaut), Atelier, Studio, Papier et Contraste élevé ; thèmes en fichiers texte, appliqués dans la seconde à chaque enregistrement.
-- **Apparence** par-dessus le thème : couleur d'accent, polices, taille du texte, arrondis, opacité des panneaux ; **fond de fenêtre** en verre dépoli, dégradé ou image de votre choix.
+- **Apparence** par-dessus le thème : couleur d'accent, polices, taille du texte, arrondis, opacité des panneaux ; **fond de fenêtre** en verre dépoli, dégradé, image de votre choix ou fond d'écran de Windows, flou réglable, et une image propre à chaque dossier si vous le souhaitez.
 - **Raccourcis clavier** tous modifiables, y compris à deux touches (Ctrl+K puis Ctrl+T) ; **palette de commandes** (Ctrl+Maj+P).
 - **Barre d'outils** personnalisable : ajouter, ordonner, retirer les boutons.
 - **Menu du clic droit** de Swift Explorer, rapide et clair ; le menu complet de Windows (Ouvrir avec, Envoyer vers, 7-Zip…) reste à un clic, ou Maj+clic droit.
