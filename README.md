@@ -33,7 +33,7 @@
 | | |
 |---|---|
 | ⚡ **Instantané** | 100 000 fichiers affichés en moins de 10 ms ; listage, tri, miniatures, recherche et copies en arrière-plan : la fenêtre ne gèle jamais. |
-| 🪟 **Moderne** | Verre dépoli, onglets verticaux, double volet, aperçu de presque tout sans ouvrir de programme. |
+| 🪟 **Moderne** | Verre dépoli, onglets et espaces de travail, double volet, aperçu de presque tout sans ouvrir de programme. |
 | 🎨 **Personnalisable** | Thèmes, couleurs, polices, fond, raccourcis, barre d'outils ; chaque fonction se désactive. |
 | 🧰 **Outillé** | Archives et serveurs SFTP/FTP comme des dossiers, renommage par lot, espace disque, doublons, synchronisation. |
 | 🔒 **Respectueux** | Aucune télémétrie, aucun compte ; versions signées, journaux de diagnostic anonymisés. |
@@ -42,7 +42,7 @@
 <summary><b>En détail</b></summary>
 
 - **Instantané** : un dossier de 100 000 fichiers affiche ses premières lignes en moins de 10 ms. Le listage, le tri, les miniatures, la recherche et les copies tournent en arrière-plan : la fenêtre ne gèle jamais.
-- **Moderne** : fenêtre en verre dépoli, onglets verticaux, double volet, aperçu de presque tout (photos, PDF, documents Office, code, musique et vidéo) sans ouvrir de programme.
+- **Moderne** : fenêtre en verre dépoli, onglets en haut (ou dans la barre latérale), double volet, aperçu de presque tout (photos, PDF, documents Office, code, musique et vidéo) sans ouvrir de programme.
 - **Personnalisable** : thèmes, couleurs, polices, fond de fenêtre, raccourcis, barre d'outils, réglages par dossier ; chaque fonctionnalité peut être désactivée.
 - **Compatible** : copier-coller et glisser-déposer avec l'Explorateur Windows, menu contextuel de Windows (Ouvrir avec, 7-Zip…), corbeille, Ctrl+Z.
 - **Outillé** : archives comme des dossiers, serveurs SFTP et FTP comme des dossiers, renommage par lot, analyse de l'espace disque, doublons, comparaison et synchronisation de dossiers, « Qui utilise ce fichier ? », redimensionnement d'images, texte des images.
@@ -113,9 +113,9 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 ## Fonctionnalités
 
 ### Navigation
-- **Onglets verticaux** à gauche, avec un titre personnalisé (double-clic) ; clic du milieu sur un dossier pour l'ouvrir dans un nouvel onglet.
+- **Onglets** en haut de la fenêtre comme dans un navigateur (ou à gauche, au choix), avec un titre personnalisé (double-clic) ; clic du milieu sur un dossier pour l'ouvrir dans un nouvel onglet.
 - **Double volet** (Ctrl+Maj+S) : deux dossiers côte à côte, chacun avec son adresse, sa recherche et son historique ; glissez de l'un à l'autre, ou Maj+F5 (copier) et F6 (déplacer) ; l'aperçu suit le volet actif ; la séparation se déplace à la souris.
-- **Onglets** réordonnés en les glissant, dupliqués, **épinglés** (en tête, protégés de Ctrl+W), rouverts après fermeture (Ctrl+Maj+T) et au lancement, regroupés en **espaces de travail** nommés ; la fenêtre rouvre à sa place et à sa taille.
+- **Onglets** réordonnés en les glissant, dupliqués, **épinglés** (en tête, protégés de Ctrl+W), rouverts après fermeture (Ctrl+Maj+T) et au lancement, regroupés en **espaces de travail** nommés et colorés, qu'on **enregistre** pour les rouvrir plus tard (menu, palette ou barre des tâches) ; la fenêtre rouvre à sa place et à sa taille.
 - **Fil d'Ariane** cliquable (la flèche › liste les sous-dossiers, on peut y déposer des fichiers) et **saisie de chemin** avec complétion (Tab), `%VAR%`, `~` et `shell:` acceptés.
 - **Historique** précédent / suivant, boutons latéraux de la souris compris, liste au clic droit, clic du milieu → nouvel onglet ; en revenant, la sélection et le défilement sont retrouvés ; Alt+↑ remonte au parent et resélectionne le dossier quitté.
 - **Barre latérale** redimensionnable, sections repliables d'un clic sur leur titre : favoris (glissez-y un dossier pour l'épingler), éléments récents, recherches enregistrées, serveurs, lecteurs avec jauge d'espace libre, réseau, et **arborescence des dossiers** qui suit le dossier ouvert.
