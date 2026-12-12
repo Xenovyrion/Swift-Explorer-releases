@@ -95,7 +95,8 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Ctrl+A · Ctrl+Maj+A · Ctrl+I | Tout sélectionner · sélectionner par motif (`*.jpg; *.png`) · inverser la sélection |
 | Ctrl+Z · Ctrl+Y | Annuler · rétablir (50 opérations, historique dans la palette) |
 | Ctrl+H | Afficher les fichiers cachés |
-| Ctrl+molette | Taille des vignettes (vue grille) |
+| Ctrl+molette · Ctrl+plus / moins · Ctrl+0 | Zoom : vue détails compacte → confortable, puis vignettes de plus en plus grandes |
+| Ctrl+Maj+B | Ajouter au panier |
 | Ctrl+Maj+P | Palette de commandes |
 | Ctrl+, | Réglages |
 
@@ -121,7 +122,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Navigation synchronisée** du double volet (bouton en forme de maillon) : l'autre volet entre dans les mêmes sous-dossiers et remonte avec le premier.
 
 ### Affichage
-- **Trois vues** : détails, grille de vignettes (taille réglable à Ctrl+molette) et colonnes à la macOS.
+- **Trois vues** : détails, grille de vignettes et colonnes à la macOS ; Ctrl+molette zoome de la vue détails jusqu'aux grandes vignettes, comme dans l'Explorateur.
 - **Colonnes** triables et redimensionnables (Modifié, Créé, Type, Taille) ; **regroupement** par type, date ou taille.
 - **Taille des dossiers**, calculée en arrière-plan et comptée dans la taille de la sélection.
 - **Miniatures** des images, vidéos et documents (au choix : aucune, images et vidéos, tous les types), chargées seulement pour ce qui est à l'écran ; textures et images HDR (TGA, DDS, EXR, HDR) comprises.
@@ -148,7 +149,10 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 
 ### Fichiers
 - Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso** ; pendant un glisser, un dossier ou un onglet survolé s'ouvre et la liste défile près de son bord ; Alt en lâchant propose déplacer, copier ou créer des raccourcis.
-- Copies et déplacements en arrière-plan, avec progression et annulation ; en cas de conflit, les deux versions sont comparées et vous choisissez (garder les deux, remplacer, ignorer).
+- **Panier** : rassemblez des fichiers de plusieurs dossiers, puis copiez-les ou déplacez-les d'un coup.
+- **Icônes personnalisées** (votre dossier d'images), **barre latérale réordonnable**, favoris de Windows retirables.
+- **Page d'accueil** (favoris, disques, fichiers récents en vignettes), **onglets détachables** en nouvelle fenêtre, **aperçu au survol** des images et vidéos, **liste de raccourcis** et notifications Windows dans la barre des tâches.
+- Copies et déplacements en arrière-plan, avec progression (aussi sur le bouton de la barre des tâches) et annulation ; en cas de conflit, les deux versions sont comparées et vous choisissez (garder les deux, remplacer, ignorer).
 - Corbeille, suppression définitive (Maj+Suppr), **annuler sur 50 niveaux** (Ctrl+Z), rétablir (Ctrl+Y) et historique des opérations.
 - **Dossiers surveillés** : ce qu'un autre programme crée, renomme ou supprime apparaît aussitôt, sans perdre la sélection.
 - **Étiquettes de couleur** rangées avec le fichier (disques NTFS), posées au clavier (Alt+1 à Alt+7), visibles dans les résultats de recherche, et filtre par étiquette ; **sélection par motif** (Ctrl+Maj+A, `*.jpg; *.png`) et inversion (Ctrl+I).
