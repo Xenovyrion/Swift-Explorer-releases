@@ -26,6 +26,8 @@
   &nbsp;·&nbsp; <a href="#signaler-un-problème">Signaler un problème</a>
 </p>
 
+<!-- demo: 01-apercu-general.gif | Swift Explorer en action : page d'accueil, navigation et aperçu -->
+
 ---
 
 ## Pourquoi Swift Explorer ?
@@ -50,6 +52,8 @@
 
 </details>
 
+<!-- demo: 02-vitesse.gif | Un dossier de 100 000 fichiers ouvert et parcouru instantanément -->
+
 ## Installation
 
 1. Téléchargez **`SwiftExplorer-Setup.exe`** depuis la [dernière version](https://github.com/Xenovyrion/Swift-Explorer-releases/releases/latest).
@@ -58,8 +62,6 @@
 4. Les mises à jour sont ensuite automatiques.
 
 Swift Explorer s'installe dans Program Files, pour tous les comptes de l'ordinateur. Si la version 1.1.0 était installée pour votre compte seulement, l'installateur la remplace.
-
-Version portable, sans installation : téléchargez plutôt `swift-explorer.exe` et lancez-le depuis le dossier de votre choix (modifiable, pour les mises à jour).
 
 **Configuration requise** : Windows 10 ou 11, 64 bits. Sur Windows 10, installez la police [Segoe Fluent Icons](https://aka.ms/SegoeFluentIcons) pour afficher les icônes.
 
@@ -77,7 +79,7 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 | Alt+↑ | Dossier parent |
 | Ctrl+L | Saisir un chemin (Tab complète) |
 | Ctrl+F | Filtrer le dossier (Entrée : chercher aussi dans les sous-dossiers) |
-| Ctrl+K | Rechercher sur tous les disques (option de l'installateur ou Réglages → Général) |
+| Ctrl+K | Rechercher sur tous les disques (option de l'installateur ou Réglages → Recherche et index) |
 | Ctrl+T · Ctrl+W · Ctrl+Tab | Nouvel onglet · fermer l'onglet · onglet suivant |
 | Ctrl+Maj+T · Ctrl+N | Rouvrir l'onglet ou l'espace fermé · nouvelle fenêtre |
 | Ctrl+Maj+N · Ctrl+Alt+N | Nouveau dossier · nouveau dossier avec la sélection |
@@ -104,6 +106,8 @@ Version portable, sans installation : téléchargez plutôt `swift-explorer.exe`
 
 Tous les raccourcis se modifient dans Réglages → Raccourcis clavier.
 
+<!-- demo: 22-decouvrir.gif | Réglages → Découvrir : chaque fonction avec sa mini-démo -->
+
 Pour ouvrir un serveur, tapez son adresse dans la barre d'adresse (Ctrl+L) : `sftp://utilisateur@serveur`, `ftp://…` ou `ftps://…`.
 
 La recherche ignore la casse et les accents (« ete » trouve « Été ») et tolère les lettres manquantes (« rppor » trouve « rapport ») ; `ext:pdf,docx` limite aux extensions données.
@@ -121,6 +125,10 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Barre latérale** redimensionnable, sections repliables d'un clic sur leur titre : favoris (glissez-y un dossier pour l'épingler), éléments récents, recherches enregistrées, serveurs, lecteurs avec jauge d'espace libre, réseau, et **arborescence des dossiers** qui suit le dossier ouvert.
 - **Navigation synchronisée** du double volet (bouton en forme de maillon) : l'autre volet entre dans les mêmes sous-dossiers et remonte avec le premier.
 
+<!-- demo: 06-onglets-espaces.gif | Onglets, onglets épinglés et espaces de travail enregistrés -->
+<!-- demo: 05-palette.gif | Palette de commandes (Ctrl+Maj+P) -->
+<!-- demo: 21-onglet-detache.gif | Un onglet glissé hors de la fenêtre devient une nouvelle fenêtre -->
+
 ### Affichage
 - **Trois vues** : détails, grille de vignettes et colonnes à la macOS ; Ctrl+molette zoome de la vue détails jusqu'aux grandes vignettes, comme dans l'Explorateur.
 - **Colonnes** triables et redimensionnables (Modifié, Créé, Type, Taille) ; **regroupement** par type, date ou taille.
@@ -129,12 +137,18 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Réglages par dossier** : chaque dossier retient sa vue et son tri, et peut avoir sa propre couleur d'accent.
 - Densité des lignes (compacte, standard, confortable), fichiers cachés (Ctrl+H), éléments coupés grisés jusqu'au collage.
 
+<!-- demo: 09-zoom.gif | Ctrl+molette : de la vue détails compacte aux grandes vignettes -->
+<!-- demo: 10-colonnes-lasso.gif | Vue colonnes et sélection au lasso -->
+
 ### Recherche
 - **Filtre instantané** du dossier (Ctrl+F, ou tapez simplement des lettres) ; Entrée cherche aussi dans les sous-dossiers.
 - **Recherche sur tous les disques** (Ctrl+K) : un service Windows indexe les noms de fichiers des disques NTFS et répond pendant la frappe ; chacun ne voit que ce qu'il a le droit d'ouvrir.
 - Casse et accents ignorés (« ete » trouve « Été »), lettres manquantes tolérées (« rppor » trouve « rapport »), `ext:pdf,docx` pour filtrer par extension.
 - **Recherche avancée** : `type:image`, `taille:>10mo`, `modifié:semaine`, `tag:rouge`, `-mot` pour exclure, `"deux mots"` pour une phrase exacte ; **recherches enregistrées** dans la barre latérale.
 - **Dans le contenu** : `contient:facture` lit le texte des fichiers, y compris Word, Excel, PowerPoint, OpenDocument et PDF.
+
+<!-- demo: 03-recherche.gif | Recherche sur tous les disques (Ctrl+K), résultats pendant la frappe -->
+<!-- demo: 04-filtre.gif | Filtrer le dossier en tapant -->
 
 ### Aperçu
 - **Panneau d'aperçu** à droite (Alt+P) et **aperçu en grand** (Espace, ← → pour passer au voisin) :
@@ -146,6 +160,10 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
   - **texte d'une image** lu par la reconnaissance de caractères de Windows, prêt à copier ;
   - contenu d'un fichier situé dans une archive.
 - **Métadonnées** : dimensions, appareil photo et réglages de prise de vue, durée, artiste, album, auteur, nombre de pages ; mots-clés, modifiables directement dans l'aperçu.
+
+<!-- demo: 11-apercu-grand.gif | Aperçu en grand (Espace) : photos, PDF et vidéos -->
+<!-- demo: 12-metadonnees.gif | Volet d'aperçu : métadonnées et mots-clés modifiables -->
+<!-- demo: 13-survol.gif | Aperçu au survol en vue détails -->
 
 ### Fichiers
 - Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso** ; pendant un glisser, un dossier ou un onglet survolé s'ouvre et la liste défile près de son bord ; Alt en lâchant propose déplacer, copier ou créer des raccourcis.
@@ -164,16 +182,25 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Partager** : la feuille de partage de Windows (courriel, Teams, Partage de proximité…).
 - **Glisser vers d'autres programmes** : bureau, Explorateur, courriel, éditeur.
 
+<!-- demo: 07-double-volet.gif | Double volet : déplacer vers l'autre volet avec F6 -->
+<!-- demo: 08-panier.gif | Panier : rassembler des fichiers de plusieurs dossiers -->
+<!-- demo: 14-etiquettes.gif | Étiquettes de couleur au clavier et recherche par étiquette -->
+<!-- demo: 16-renommage.gif | Renommage par lot, puis Ctrl+Z -->
+
 ### Archives
 - **.zip, .7z, .rar, .tar, .tar.gz, .cab** et archives découpées s'ouvrent comme des dossiers, avec aperçu, tri et filtre.
 - Extraction par glisser-déposer, Ctrl+C ou « Extraire dans un dossier » ; archives protégées par mot de passe.
 - Les .zip (et les .7z et .tar avec [7-Zip](https://7-zip.org)) se **modifient comme des dossiers** : ajouter, renommer, supprimer.
 - **Compresser** : format (.zip, .7z, .tar, .tar.gz), niveau, mot de passe (AES-256), noms chiffrés (.7z), découpage en volumes.
 
+<!-- demo: 15-archives.gif | Une archive .zip ouverte comme un dossier, puis une compression -->
+
 ### Serveurs
 - **SFTP, FTP et FTPS** : tapez `sftp://utilisateur@serveur/dossier` (ou `ftp://`, `ftps://`) dans la barre d'adresse et le serveur se parcourt comme un dossier : ouvrir, copier, coller, glisser-déposer, renommer, supprimer, avec la file de copie.
 - **Section « Serveurs »** dans la barre latérale : serveurs récents et épinglés, hôtes de `~/.ssh/config`, sites de **FileZilla** et **WinSCP** repris d'office ; clic droit → **Envoyer vers** un serveur.
 - Sécurité : clés SSH, agent SSH de Windows et Pageant ; empreinte du serveur à confirmer à la première connexion ; mots de passe retenus seulement sur demande, chiffrés dans le Gestionnaire d'identification de Windows ; avertissement quand un serveur FTP ne chiffre pas la connexion.
+
+<!-- demo: 20-sftp.gif | Un serveur SFTP parcouru comme un dossier -->
 
 ### Outils
 - **Qui utilise ce fichier ?** : les programmes qui gardent un fichier ou un dossier ouvert, avec « Fermer le programme » (il peut proposer d'enregistrer) ou « Forcer l'arrêt ».
@@ -192,10 +219,14 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Menu du clic droit** de Swift Explorer, rapide et clair ; le menu complet de Windows (Ouvrir avec, Envoyer vers, 7-Zip…) reste à un clic, ou Maj+clic droit.
 - **Fonctionnalités activables une à une** (Réglages → Fonctions), rangées par catégorie et expliquées :
   - *Navigation et onglets* : double volet, onglets rouverts au lancement, archives comme des dossiers, éléments récents, état Git ;
-  - *Affichage* : extensions des noms, aperçu en grand, miniatures, taille des dossiers ;
-  - *Sélection et saisie* : cases à cocher, lasso, renommer d'un clic, filtrer en tapant ;
+  - *Affichage* : extensions des noms, animations, notifications, taille des dossiers ;
+  - *Sélection et saisie* : cases à cocher, lasso, renommer d'un clic ;
+  - et des pages dédiées : *Recherche et index*, *Aperçu* (miniatures, aperçu en grand ou au survol), *Réseau*, *Avancé* ;
   - *Glisser-déposer* : ouverture au survol, menu Alt au dépôt, glisser vers d'autres programmes.
-- **Modules** : des commandes supplémentaires ajoutées au menu par de simples fichiers texte ; un module n'est actif qu'une fois activé par vous.
+- **Modules** : des commandes supplémentaires ajoutées au menu par de simples fichiers texte, avec leur raccourci clavier si vous le souhaitez ; un module n'est actif qu'une fois activé par vous.
+
+<!-- demo: 17-personnalisation.gif | Thème, accent, fond et flou changés en direct -->
+<!-- demo: 18-par-dossier.gif | Image de fond et couleur propres à un dossier -->
 
 ### Intégration à Windows
 - **Explorateur par défaut** (option) : dossiers, lecteurs et Win+E s'ouvrent dans Swift Explorer.
@@ -205,6 +236,9 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Git** : branche dans le fil d'Ariane, état des fichiers modifiés.
 - **Lecteurs** : éjecter une clé ou un disque, monter une image ISO ou VHD.
 - **Mises à jour automatiques** et signées ; **Nouveautés** dans les réglages.
+
+<!-- demo: 19-git.gif | État Git : branche et fichiers modifiés -->
+<!-- demo: 23-windows.gif | Win+E, liste de raccourcis et progression dans la barre des tâches -->
 
 ## Remplacer l'Explorateur Windows
 
@@ -216,18 +250,18 @@ Après la fermeture de sa dernière fenêtre, Swift Explorer reste en mémoire (
 
 ## Mises à jour
 
-Le service Swift Explorer, installé avec le programme, vérifie toutes les 6 heures environ si une nouvelle version est publiée ici, puis la télécharge et l'installe, sans rien vous demander : la fenêtre suivante s'ouvre dans la nouvelle version. Désactivable dans Réglages → Général (droits administrateur demandés).
+Le service Swift Explorer, installé avec le programme, vérifie toutes les 6 heures environ si une nouvelle version est publiée ici, puis télécharge son installateur et le lance, sans rien vous demander : Swift Explorer se ferme quelques secondes (vos onglets sont enregistrés), se met à jour, puis se rouvre tout seul, avec ses fenêtres s'il en avait d'ouvertes. Désactivable dans Réglages → Mises à jour (droits administrateur demandés).
 
-Version portable : la nouvelle version est téléchargée en arrière-plan puis installée au lancement suivant.
+Pour l'avoir tout de suite : Réglages → Mises à jour → **Rechercher une mise à jour**, puis **Installer** (Windows demande l'autorisation).
 
 Chaque version est **signée** : une mise à jour dont la signature ne correspond pas est rejetée. Aucune autre donnée n'est envoyée : pas de télémétrie, pas de compte.
 
 ### Vérifier un téléchargement
 
-Chaque version contient `swift-explorer.exe.minisig`. Avec [minisign](https://jedisct1.github.io/minisign/) :
+Chaque version contient `SwiftExplorer-Setup.exe.minisig`. Avec [minisign](https://jedisct1.github.io/minisign/) :
 
 ```powershell
-minisign -Vm swift-explorer.exe -P RWS13hkkjm7Z1vNTLqpTodIbgbYLUKCGqJosuX+cFYa2AgEVQSy9VoMg
+minisign -Vm SwiftExplorer-Setup.exe -P RWS13hkkjm7Z1vNTLqpTodIbgbYLUKCGqJosuX+cFYa2AgEVQSy9VoMg
 ```
 
 Le message « Signature and comment signature verified » et le commentaire `swift-explorer x.y.z` confirment que le fichier est authentique et de quelle version il s'agit.
@@ -235,8 +269,6 @@ Le message « Signature and comment signature verified » et le commentaire `swi
 ## Désinstaller
 
 **Paramètres de Windows → Applications → Applications installées → Swift Explorer → Désinstaller.** Tout est défait : l'Explorateur Windows redevient l'explorateur par défaut, le lancement avec Windows et le service sont retirés, ainsi que les raccourcis et le programme. Vos réglages (`%APPDATA%\SwiftExplorer`) sont gardés.
-
-Version portable : désactivez **Explorateur par défaut** et **Lancer avec Windows** dans les réglages, quittez Swift Explorer (icône de notification → Quitter), puis supprimez `swift-explorer.exe` et les dossiers `%APPDATA%\SwiftExplorer` (réglages, thèmes, modules) et `%LOCALAPPDATA%\SwiftExplorer` (mises à jour).
 
 ## Vos données
 
@@ -247,7 +279,7 @@ Tout reste sur votre ordinateur :
 | `%APPDATA%\SwiftExplorer` | Réglages, raccourcis, thèmes et modules personnels, modèles « Nouveau », empreintes des serveurs acceptés |
 | Gestionnaire d'identification de Windows | Mots de passe des serveurs, seulement si vous avez coché « Se souvenir du mot de passe » ; retirer le serveur de la barre latérale les efface |
 | Le fichier lui-même (disques NTFS) | Étiquettes de couleur, qui suivent le fichier quand il est copié ou déplacé |
-| `%LOCALAPPDATA%\SwiftExplorer` | Mise à jour en attente (version portable), journaux de diagnostic anonymisés (`logs`) |
+| `%LOCALAPPDATA%\SwiftExplorer` | Journaux de diagnostic anonymisés (`logs`), caches, installateur téléchargé par « Installer » (`update`) |
 
 ## Signaler un problème
 
