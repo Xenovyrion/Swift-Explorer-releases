@@ -181,7 +181,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 <!-- demo: 13-survol.gif | Aperçu au survol en vue détails -->
 
 ### Fichiers
-- Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso** ; pendant un glisser, un dossier ou un onglet survolé s'ouvre et la liste défile près de son bord ; Alt en lâchant propose déplacer, copier ou créer des raccourcis.
+- Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso** ; pendant un glisser, un dossier ou un onglet survolé s'ouvre et la liste défile près de son bord ; Alt en lâchant propose déplacer, copier, créer des raccourcis ou des liens symboliques ; **Copier vers… / Déplacer vers…** vers un dossier récent, un favori, un onglet ouvert ou l'autre volet.
 - **Panier** : rassemblez des fichiers de plusieurs dossiers, puis copiez-les ou déplacez-les d'un coup.
 - **Icônes personnalisées** (votre dossier d'images), **barre latérale réordonnable**, favoris de Windows retirables.
 - **Page d'accueil** (favoris, disques, fichiers récents en vignettes), **onglets détachables** en nouvelle fenêtre, **aperçu au survol** des images et vidéos, **liste de raccourcis** et notifications Windows dans la barre des tâches.
@@ -191,9 +191,9 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Étiquettes de couleur** rangées avec le fichier (disques NTFS), posées au clavier (Alt+1 à Alt+7), visibles dans les résultats de recherche, et filtre par étiquette ; **sélection par motif** (Ctrl+Maj+A, `*.jpg; *.png`) et inversion (Ctrl+I).
 - Opération refusée faute de droits : relancée en administrateur d'un clic. Fichier ouvert dans un autre programme : le message nomme ce programme (« ouvert dans Microsoft Word ») et propose de le fermer puis de réessayer.
 - Renommer (F2, ou clic lent sur le nom) ; **renommage par lot** : modèle numéroté, date de prise de vue des photos, nom du dossier, rechercher / remplacer (expressions régulières comprises), casse, numérotation par dossier, aperçu des nouveaux noms, annulable.
-- **Nouveau** : dossier, document texte, et vos propres **modèles** (fichiers ou arborescences complètes déposés dans le dossier des modèles).
+- **Nouveau** : dossier, document texte, fichier au nom libre (`notes.md`, `.gitignore`), les types de vos programmes comme dans l'Explorateur (Word, Excel, PowerPoint, dossier compressé…), et vos propres **modèles** (fichiers ou arborescences complètes déposés dans le dossier des modèles).
 - **Coller comme fichier** (Ctrl+Maj+V) : le texte ou l'image du presse-papiers (une capture d'écran par exemple) devient un fichier.
-- Copier le chemin (Ctrl+Maj+C, ou entre guillemets, `file://`, `\\?\`…), Propriétés de Windows (Alt+Entrée), ouvrir un Terminal ou l'Explorateur Windows ici.
+- Copier le chemin (Ctrl+Maj+C, ou entre guillemets, `file://`, `\\?\`…), Propriétés de Windows (Alt+Entrée), ouvrir un Terminal, **VS Code** (ou Cursor, Windsurf, VSCodium) ou l'Explorateur Windows ici.
 - **Partager** : la feuille de partage de Windows (courriel, Teams, Partage de proximité…).
 - **Glisser vers d'autres programmes** : bureau, Explorateur, courriel, éditeur.
 
@@ -238,7 +238,8 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
   - *Sélection et saisie* : cases à cocher, lasso, renommer d'un clic ;
   - et des pages dédiées : *Recherche et index*, *Aperçu* (miniatures, aperçu en grand ou au survol), *Réseau*, *Avancé* ;
   - *Glisser-déposer* : ouverture au survol, menu Alt au dépôt, glisser vers d'autres programmes.
-- **Modules** : des commandes supplémentaires ajoutées au menu par de simples fichiers texte, avec leur raccourci clavier si vous le souhaitez ; un module n'est actif qu'une fois activé par vous.
+- **Modules** : des commandes supplémentaires ajoutées au clic droit par de simples fichiers texte, rangées au besoin dans un sous-menu, avec leur raccourci clavier si vous le souhaitez ; un module n'est actif qu'une fois activé par vous.
+- **Menu du clic droit à votre goût** : masquez les entrées dont vous ne vous servez pas et changez leur ordre (Réglages → Disposition).
 
 <p align="center"><img src="assets/demos/17-personnalisation.gif" width="760" alt="Thèmes changés en direct"><br><sub>Thèmes changés en direct</sub></p>
 <!-- demo: 18-par-dossier.gif | Image de fond et couleur propres à un dossier -->
