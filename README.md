@@ -26,7 +26,7 @@
   &nbsp;·&nbsp; <a href="#signaler-un-problème">Signaler un problème</a>
 </p>
 
-<!-- demo: 01-apercu-general.gif | Swift Explorer en action : page d'accueil, navigation et aperçu -->
+<p align="center"><img src="assets/demos/01-apercu-general.gif" width="760" alt="Swift Explorer en action : page d'accueil, navigation et aperçu"><br><sub>Swift Explorer en action : page d'accueil, navigation et aperçu</sub></p>
 
 ---
 
@@ -52,7 +52,7 @@
 
 </details>
 
-<!-- demo: 02-vitesse.gif | Un dossier de 100 000 fichiers ouvert et parcouru instantanément -->
+<p align="center"><img src="assets/demos/02-vitesse.gif" width="760" alt="Un dossier de 100 000 fichiers ouvert et parcouru instantanément"><br><sub>Un dossier de 100 000 fichiers ouvert et parcouru instantanément</sub></p>
 
 ## Installation
 
@@ -106,7 +106,7 @@ Swift Explorer s'installe dans Program Files, pour tous les comptes de l'ordinat
 
 Tous les raccourcis se modifient dans Réglages → Raccourcis clavier.
 
-<!-- demo: 22-decouvrir.gif | Réglages → Découvrir : chaque fonction avec sa mini-démo -->
+<p align="center"><img src="assets/demos/22-decouvrir.gif" width="760" alt="Réglages → Découvrir : chaque fonction avec sa mini-démo"><br><sub>Réglages → Découvrir : chaque fonction avec sa mini-démo</sub></p>
 
 Pour ouvrir un serveur, tapez son adresse dans la barre d'adresse (Ctrl+L) : `sftp://utilisateur@serveur`, `ftp://…` ou `ftps://…`.
 
@@ -125,8 +125,13 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Barre latérale** redimensionnable, sections repliables d'un clic sur leur titre : favoris (glissez-y un dossier pour l'épingler), éléments récents, recherches enregistrées, serveurs, lecteurs avec jauge d'espace libre, réseau, et **arborescence des dossiers** qui suit le dossier ouvert.
 - **Navigation synchronisée** du double volet (bouton en forme de maillon) : l'autre volet entre dans les mêmes sous-dossiers et remonte avec le premier.
 
-<!-- demo: 06-onglets-espaces.gif | Onglets, onglets épinglés et espaces de travail enregistrés -->
-<!-- demo: 05-palette.gif | Palette de commandes (Ctrl+Maj+P) -->
+<p align="center"><img src="assets/demos/06-onglets-espaces.gif" width="760" alt="Onglets, onglets épinglés et espaces de travail enregistrés"><br><sub>Onglets, onglets épinglés et espaces de travail enregistrés</sub></p>
+
+<details><summary>Plus de démos</summary>
+
+<p align="center"><img src="assets/demos/05-palette.gif" width="760" alt="Palette de commandes (Ctrl+Maj+P)"><br><sub>Palette de commandes (Ctrl+Maj+P)</sub></p>
+
+</details>
 <!-- demo: 21-onglet-detache.gif | Un onglet glissé hors de la fenêtre devient une nouvelle fenêtre -->
 
 ### Affichage
@@ -137,8 +142,13 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Réglages par dossier** : chaque dossier retient sa vue et son tri, et peut avoir sa propre couleur d'accent.
 - Densité des lignes (compacte, standard, confortable), fichiers cachés (Ctrl+H), éléments coupés grisés jusqu'au collage.
 
-<!-- demo: 09-zoom.gif | Ctrl+molette : de la vue détails compacte aux grandes vignettes -->
-<!-- demo: 10-colonnes-lasso.gif | Vue colonnes et sélection au lasso -->
+<p align="center"><img src="assets/demos/09-zoom.gif" width="760" alt="Ctrl+molette (ou Ctrl+plus / moins) : des grandes vignettes à la vue détails compacte"><br><sub>Ctrl+molette (ou Ctrl+plus / moins) : des grandes vignettes à la vue détails compacte</sub></p>
+
+<details><summary>Plus de démos</summary>
+
+<p align="center"><img src="assets/demos/10-colonnes-lasso.gif" width="760" alt="Vue colonnes et sélection au lasso"><br><sub>Vue colonnes et sélection au lasso</sub></p>
+
+</details>
 
 ### Recherche
 - **Filtre instantané** du dossier (Ctrl+F, ou tapez simplement des lettres) ; Entrée cherche aussi dans les sous-dossiers.
@@ -147,8 +157,8 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Recherche avancée** : `type:image`, `taille:>10mo`, `modifié:semaine`, `tag:rouge`, `-mot` pour exclure, `"deux mots"` pour une phrase exacte ; **recherches enregistrées** dans la barre latérale.
 - **Dans le contenu** : `contient:facture` lit le texte des fichiers, y compris Word, Excel, PowerPoint, OpenDocument et PDF.
 
+<p align="center"><img src="assets/demos/04-filtre.gif" width="760" alt="Filtrer le dossier en tapant"><br><sub>Filtrer le dossier en tapant</sub></p>
 <!-- demo: 03-recherche.gif | Recherche sur tous les disques (Ctrl+K), résultats pendant la frappe -->
-<!-- demo: 04-filtre.gif | Filtrer le dossier en tapant -->
 
 ### Aperçu
 - **Panneau d'aperçu** à droite (Alt+P) et **aperçu en grand** (Espace, ← → pour passer au voisin) :
@@ -161,8 +171,13 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
   - contenu d'un fichier situé dans une archive.
 - **Métadonnées** : dimensions, appareil photo et réglages de prise de vue, durée, artiste, album, auteur, nombre de pages ; mots-clés, modifiables directement dans l'aperçu.
 
-<!-- demo: 11-apercu-grand.gif | Aperçu en grand (Espace) : photos, PDF et vidéos -->
-<!-- demo: 12-metadonnees.gif | Volet d'aperçu : métadonnées et mots-clés modifiables -->
+<p align="center"><img src="assets/demos/11-apercu-grand.gif" width="760" alt="Aperçu en grand (Espace), flèches pour passer d'une photo à l'autre"><br><sub>Aperçu en grand (Espace), flèches pour passer d'une photo à l'autre</sub></p>
+
+<details><summary>Plus de démos</summary>
+
+<p align="center"><img src="assets/demos/12-metadonnees.gif" width="760" alt="Volet d'aperçu : métadonnées et mots-clés modifiables"><br><sub>Volet d'aperçu : métadonnées et mots-clés modifiables</sub></p>
+
+</details>
 <!-- demo: 13-survol.gif | Aperçu au survol en vue détails -->
 
 ### Fichiers
@@ -182,7 +197,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Partager** : la feuille de partage de Windows (courriel, Teams, Partage de proximité…).
 - **Glisser vers d'autres programmes** : bureau, Explorateur, courriel, éditeur.
 
-<!-- demo: 07-double-volet.gif | Double volet : déplacer vers l'autre volet avec F6 -->
+<p align="center"><img src="assets/demos/07-double-volet.gif" width="760" alt="Double volet : copier vers l'autre volet (Maj+F5)"><br><sub>Double volet : copier vers l'autre volet (Maj+F5)</sub></p>
 <!-- demo: 08-panier.gif | Panier : rassembler des fichiers de plusieurs dossiers -->
 <!-- demo: 14-etiquettes.gif | Étiquettes de couleur au clavier et recherche par étiquette -->
 <!-- demo: 16-renommage.gif | Renommage par lot, puis Ctrl+Z -->
@@ -193,7 +208,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - Les .zip (et les .7z et .tar avec [7-Zip](https://7-zip.org)) se **modifient comme des dossiers** : ajouter, renommer, supprimer.
 - **Compresser** : format (.zip, .7z, .tar, .tar.gz), niveau, mot de passe (AES-256), noms chiffrés (.7z), découpage en volumes.
 
-<!-- demo: 15-archives.gif | Une archive .zip ouverte comme un dossier, puis une compression -->
+<p align="center"><img src="assets/demos/15-archives.gif" width="760" alt="Une archive .zip ouverte comme un dossier"><br><sub>Une archive .zip ouverte comme un dossier</sub></p>
 
 ### Serveurs
 - **SFTP, FTP et FTPS** : tapez `sftp://utilisateur@serveur/dossier` (ou `ftp://`, `ftps://`) dans la barre d'adresse et le serveur se parcourt comme un dossier : ouvrir, copier, coller, glisser-déposer, renommer, supprimer, avec la file de copie.
@@ -225,7 +240,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
   - *Glisser-déposer* : ouverture au survol, menu Alt au dépôt, glisser vers d'autres programmes.
 - **Modules** : des commandes supplémentaires ajoutées au menu par de simples fichiers texte, avec leur raccourci clavier si vous le souhaitez ; un module n'est actif qu'une fois activé par vous.
 
-<!-- demo: 17-personnalisation.gif | Thème, accent, fond et flou changés en direct -->
+<p align="center"><img src="assets/demos/17-personnalisation.gif" width="760" alt="Thèmes changés en direct"><br><sub>Thèmes changés en direct</sub></p>
 <!-- demo: 18-par-dossier.gif | Image de fond et couleur propres à un dossier -->
 
 ### Intégration à Windows
@@ -237,7 +252,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Lecteurs** : éjecter une clé ou un disque, monter une image ISO ou VHD.
 - **Mises à jour automatiques** et signées ; **Nouveautés** dans les réglages.
 
-<!-- demo: 19-git.gif | État Git : branche et fichiers modifiés -->
+<p align="center"><img src="assets/demos/19-git.gif" width="760" alt="État Git : branche et fichiers modifiés"><br><sub>État Git : branche et fichiers modifiés</sub></p>
 <!-- demo: 23-windows.gif | Win+E, liste de raccourcis et progression dans la barre des tâches -->
 
 ## Remplacer l'Explorateur Windows
