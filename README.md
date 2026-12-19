@@ -204,7 +204,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 
 ### Archives
 - **.zip, .7z, .rar, .tar, .tar.gz, .cab** et archives découpées s'ouvrent comme des dossiers, avec aperçu, tri et filtre.
-- Extraction par glisser-déposer, Ctrl+C ou « Extraire dans un dossier » ; archives protégées par mot de passe.
+- Extraction par glisser-déposer, Ctrl+C ou au clic droit, comme 7-Zip : « Extraire ici », « Extraire dans « nom » », « Extraire vers… » ; archives en plusieurs parties (`.part1.rar`, `.7z.001`) et protégées par mot de passe.
 - Les .zip (et les .7z et .tar avec [7-Zip](https://7-zip.org)) se **modifient comme des dossiers** : ajouter, renommer, supprimer.
 - **Compresser** : format (.zip, .7z, .tar, .tar.gz), niveau, mot de passe (AES-256), noms chiffrés (.7z), découpage en volumes.
 
