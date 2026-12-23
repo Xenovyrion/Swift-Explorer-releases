@@ -239,6 +239,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
   - et des pages dédiées : *Recherche et index*, *Aperçu* (miniatures, aperçu en grand ou au survol), *Réseau*, *Avancé* ;
   - *Glisser-déposer* : ouverture au survol, menu Alt au dépôt, glisser vers d'autres programmes.
 - **Modules** : des commandes supplémentaires ajoutées au clic droit par de simples fichiers texte, rangées au besoin dans un sous-menu, avec leur raccourci clavier si vous le souhaitez ; un module n'est actif qu'une fois activé par vous.
+- **Vos logiciels dans le clic droit** : les commandes de Git Bash, 7-Zip, Visual Studio, Dropbox… sont détectées toutes seules et réunies dans un sous-menu « Applications » ; chacun se masque dans les réglages, et une extension qui plante ne ferme pas Swift Explorer.
 - **Menu du clic droit à votre goût** : masquez les entrées dont vous ne vous servez pas et changez leur ordre (Réglages → Disposition).
 
 <p align="center"><img src="assets/demos/17-personnalisation.gif" width="760" alt="Thèmes changés en direct"><br><sub>Thèmes changés en direct</sub></p>
