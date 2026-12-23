@@ -181,6 +181,7 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 <!-- demo: 13-survol.gif | Aperçu au survol en vue détails -->
 
 ### Fichiers
+- **Verrouiller** un fichier ou un dossier : Swift Explorer refuse de le supprimer, de le déplacer ou de le renommer par erreur.
 - Copier, couper, coller, **glisser-déposer** (y compris avec l'Explorateur Windows et le bureau), sélection au **lasso** ; pendant un glisser, un dossier ou un onglet survolé s'ouvre et la liste défile près de son bord ; Alt en lâchant propose déplacer, copier, créer des raccourcis ou des liens symboliques ; **Copier vers… / Déplacer vers…** vers un dossier récent, un favori, un onglet ouvert ou l'autre volet.
 - **Panier** : rassemblez des fichiers de plusieurs dossiers, puis copiez-les ou déplacez-les d'un coup.
 - **Icônes personnalisées** (votre dossier d'images), **barre latérale réordonnable**, favoris de Windows retirables.
@@ -227,7 +228,8 @@ Les copies et déplacements affichent leur progression et peuvent être annulés
 - **Empreintes** SHA-256, SHA-1, MD5, SHA-512, CRC32, vérification d'une empreinte collée, fichier `.sha256` compatible avec `sha256sum`.
 
 ### Personnalisation
-- **Thèmes** : Crépuscule (par défaut), Atelier, Studio, Papier et Contraste élevé ; thèmes en fichiers texte, appliqués dans la seconde à chaque enregistrement.
+- **Style Windows 11** : couleurs, icônes et volet de navigation de l'Explorateur, en un clic, clair ou sombre selon Windows.
+- **Thèmes** : Crépuscule (par défaut), Atelier, Studio, Papier, Windows clair, Windows sombre et Contraste élevé ; thèmes en fichiers texte, appliqués dans la seconde à chaque enregistrement.
 - **Apparence** par-dessus le thème : couleur d'accent, polices, taille du texte, arrondis, opacité des panneaux ; **fond de fenêtre** en verre dépoli, dégradé, image de votre choix ou fond d'écran de Windows, flou réglable, et une image propre à chaque dossier si vous le souhaitez.
 - **Raccourcis clavier** tous modifiables, y compris à deux touches (Ctrl+K puis Ctrl+T) ; **palette de commandes** (Ctrl+Maj+P).
 - **Barre d'outils** personnalisable : ajouter, ordonner, retirer les boutons.
